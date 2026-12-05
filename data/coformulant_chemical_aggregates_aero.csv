@@ -1,0 +1,114 @@
+﻿cas_number,primary_chemical_name_from_sds,products_containing_cas_n,island_mass_kg_min_verified,island_mass_kg_max_verified,island_mass_kg_min_sensitivity,island_mass_kg_max_sensitivity,products_missing_density_or_unit_n,clp_h_statements_union,sample_products
+128601-23-0,"Hydrocarbons, C9, aromatics (aromatic solvent naphtha)",5,3171.04,5877.75,3298.86,6133.38,1,EUH066; H226; H304; H335; H336; H411,Agro Bizz Prosulfocarb; Boxer; Boxer EC; Primus XL; Starane XL
+104-76-7,2-Ethylhexanol,9,251.25,2501.22,265.45,2633.29,3,H315; H319; H332; H335,Agro Bizz Prosulfocarb; AVAUNT 150 EC; Boxer; Boxer EC; Catch; Moddevo; Moddus Start; Pixxaro EC
+26264-06-2,Calcium dodecylbenzenesulfonate (anionic surfactant),10,743.78,2481.25,782.59,2629.2,5,H302; H315; H318; H319; H412,Agro Bizz Prosulfocarb; Boxer; Boxer EC; Lodin 200 EC; Starane; Starane 180 S; Talius; Tern 750 EC
+186817-80-1,2-Ethylhexyl lactate (solvent ester),6,2175.2,2408.26,3460.98,5537.08,5,H315; H317; H319,Agros Tebu; Balaya; Orius 200 EW; Orius Gold; Orius Max 200 EW; Viverda
+64742-94-5,"Solvent naphtha (petroleum), heavy aromatic",20,953.6,1552.93,1819.0,3473.68,14,EUH066; H304; H336; H411,Atlantis; Atlantis WG; Buctril EC 225; Cleave; Comet; Cyperb 100; Foxtrot; Hussar
+78330-20-8,"Alcohols, C9-11-iso-, C10-rich, ethoxylated (surfactant)",1,579.04,868.57,579.04,868.57,0,H302; H318,Callisto
+1332-58-7,Kaolin (aluminium silicate carrier clay),3,587.96,783.95,587.96,783.95,2,,Atlantis; Atlantis WG; Broadway (Tidl. Floramix Alpha)
+68953-96-8,"Calcium dodecylbenzenesulfonate (branched alkyl, anionic surfactant)",6,137.18,527.12,141.61,540.41,1,H312; H315; H318; H411,Buctril EC 225; Cleave; Oxitril CM; Oxitril Plus; Starane 333 HL; Zypar
+68515-73-1,"Alkyl polyglucoside (D-glucopyranose, oligomeric, C8-10 glycosides)",6,0.0,526.86,0.0,574.35,3,H317; H318; H411,ATR Glyphosat 480; Flexity; Glyphomax 48 HL; Glyphomax 480; Glyphomax 480 SL; Glyphomax HL
+68604-71-7,Disodium cocoamphodipropionate (amphoteric surfactant),5,0.0,526.86,0.0,553.86,2,H318,Agros Pro Glyfosat 480; ATR Glyphosat 480; Glyphomax 48 HL; Glyphomax 480 SL; Glyphomax HL
+8061-51-6,Sodium lignosulfonate (dispersant),3,197.23,408.44,197.23,408.44,0,H319,Broadway (Tidl. Floramix Alpha); Cantus; Pirimor 500 WG
+78-83-1,2-Methylpropan-1-ol,10,79.94,393.46,156.82,489.92,5,H226; H315; H318; H332; H335; H336,Atlantis; Atlantis WG; Briotril 400 EC; Buctril EC 225; Duotril 400 EC; Fastac 50; Oxitril CM; Oxitril Plus
+68540-70-5,"Formaldehyde-methylphenol-sulfonate, sodium salt (dispersant)",2,115.38,384.59,115.38,384.59,0,H317; H319,Kerb 400 SC; Kerb 400 SC (dispensation fra 01/11-10 til 01/02-11)
+77-92-9,UNPARSED_NAME_CHECK_SDS,4,244.77,382.38,251.39,395.62,1,H315; H319; H335,Ally ST; Broadway (Tidl. Floramix Alpha); Express ST; Serrate
+7631-86-9,Silicon dioxide / amorphous silica (anti-caking carrier),3,28.95,311.0,29.8,315.23,1,,Callisto; Hussar; Signum
+68439-46-3,"Alcohols, C9-11, ethoxylated (non-ionic surfactant)",4,29.24,292.36,29.24,411.07,3,H302; H318; H319,Foxtrot; Juventus 90; Stomp; Stomp 400
+111-87-5,1-Octanol,1,72.38,289.52,72.38,289.52,0,H319; H412,Callisto
+1258274-08-6,"Naphthalenesulfonic acid-formaldehyde polymer, sodium salt (dispersant)",7,146.3,271.0,146.3,271.0,2,H315; H318,"Accurate 20 WG (tidl. Accurate); Accurate Max; Karate 2,5 WG; Karate 2.5 WG; Lamdex; Nuance Max 75 WG; Nuance WG (tidl. Nuance)"
+577-11-7,Docusate Sodium,12,104.6,224.69,150.24,439.85,5,H315; H318,"Accurate 20 WG (tidl. Accurate); Accurate Max; CUADRO 25 EC (tidl. CULTUS EC 25); Focus Ultra; Karate 2,5 WG; Karate 2.5 WG; Lamdex; Orius 200 EW"
+8050-09-7,Rosin / colophony (natural resin sticker/adjuvant),3,77.69,194.21,123.33,308.34,2,H317,Orius 200 EW; Orius Gold; Orius Max 200 EW
+99734-09-5,"Tristyrylphenol ethoxylate (poly(oxy-1,2-ethanediyl), alpha-[tris(1-phenylethyl)phenyl]-omega-hydroxy-)",6,98.83,189.99,103.72,613.52,4,H319; H411; H412,Balaya; CUADRO 25 EC (tidl. CULTUS EC 25); Cuadro NT; Sempra 500 SC; Starane 333 HL; Viverda
+557-04-0,UNPARSED_NAME_CHECK_SDS,1,185.92,185.92,185.92,185.92,0,H315; H319,Express ST
+1189173-42-9,"Hydrocarbons, C10, aromatics (<1% naphthalene)",3,104.95,166.26,104.95,166.26,0,H304; H336; H411,Ariane FG S; Starane 333 HL; Zypar
+9084-06-4,methylnaphthalenesulfonic acid sodium salt,3,15.16,151.61,15.16,151.61,0,H315; H319,"Karate 2,5 WG; Karate 2.5 WG; Tocalis (tidl. Callisto 50 WG)"
+2601-33-4,Index,2,29.52,147.62,29.52,147.62,0,H314,Glypper; Taifun 360 SL
+683-10-3,Index,2,29.52,147.62,29.52,147.62,0,H314,Glypper; Taifun 360 SL
+93763-70-3,uønskede langtidsvirkninger i vandmiljøet. Perlite,1,127.59,127.59,127.59,127.59,0,,Kaiso Sorbie
+34590-94-8,Stoffer med en grænseværdi for erhvervsmæssig eksponering Dipropylenglycolmethylether,3,36.9,120.16,36.9,120.16,0,,Ariane FG S; Belkar; Korvetto
+67-56-1,Methanol,10,0.47,109.02,15.08,165.97,4,H225; H301; H311; H331; H370; H371,Agros Pro Glyfosat 480; Amistar; ATR Glyphosat 480; Glyphomax 48 HL; Glyphomax 480; Glyphomax 480 SL; Glyphomax HL; Maredo 125 SC
+64366-70-7,2-((1-((2-ethylhexyl)poly-oxy)poly propan-2-yl)oxy)ethanol,3,64.66,107.76,65.93,139.47,1,H319; H332; H412,Biscaya OD 240; Moddevo; Moddus Start
+7664-38-2,phosphorsyre,1,28.95,86.86,28.95,86.86,0,H290; H302; H314; H315; H318; H319,Callisto
+431040-31-2,CAS-nummer,4,16.96,84.79,18.11,90.54,1,H314; H318,Barbarian Super 360; Barclay Gallup Super 360; Gallup Hi-Aktiv; Gallup Super 360
+67952-32-3,"2-Propanol, 1-amino-, phosphate (1:?)",4,16.96,84.79,18.11,90.54,1,H290; H312; H314; H318,Barbarian Super 360; Barclay Gallup Super 360; Gallup Hi-Aktiv; Gallup Super 360
+143-22-6,CAS-nummer,4,16.96,84.79,18.11,90.54,1,H318,Barbarian Super 360; Barclay Gallup Super 360; Gallup Hi-Aktiv; Gallup Super 360
+71060-57-6,CAS-nummer,4,16.96,84.79,18.11,90.54,1,H302; H318,Barbarian Super 360; Barclay Gallup Super 360; Gallup Hi-Aktiv; Gallup Super 360
+68425-94-5,"reformer fractionator, sulfonated polymers with formaldehyde",12,34.82,70.38,44.37,128.82,7,H315; H318; H319; H412,Amistar; Atlantis; Atlantis WG; Flexity; Flight Xtra; Grasp 40 SC; Lamdex; Mirador
+9043-30-5,"poly(oxy-1,2-ethanediyl), alpha isotridecyl-omega-hydroxy",5,54.57,69.52,65.07,83.0,2,H302; H318; H412,Moddus M; Tern 750 EC; Trimaxx; Trimaxx M; Zetrola
+84961-74-0,"sec-alkyl derivs., compds. with 2 propanamine",3,20.61,68.69,26.24,76.2,1,H315; H319; H412,Belkar; Korvetto; Trimaxx M
+108-32-7,Propylene Carbonate,6,25.61,55.33,84.1,155.6,2,H319,Agil 100 EC; Topik; Topik EC; Trimaxx M; Zetrola; Zypar
+25086-89-9,Index,1,35.92,44.22,35.92,44.22,0,H413,Mavrik Vita
+589-92-4,4-Methylcyclohexanone,2,21.55,43.11,21.55,43.11,0,H226; H302; H314; H318,Moddevo; Moddus Start
+112-18-5,Lauryldimethylamine,2,2.95,29.52,2.95,29.52,0,H302; H314; H400,Glypper; Taifun 360 SL
+14807-96-6,R65 - Farlig: kan give lungeskade ved indtagelse. Talc,3,27.36,28.92,27.36,28.92,0,H315; H318,Kaiso Sorbie; Pirimor 500 WG; Safari 50 WG
+7783-20-2,Indhold (W/W): < 15 % CAS-nummer,2,0.0,28.78,0.0,28.78,0,,Cantus; Signum
+2634-33-5,"1,2-benzisothiazol-3(2H)-on",31,0.02,25.07,0.17,30.48,17,H302; H315; H317; H318; H330; H400; H410; H411,Amistar; Amistar Gold; Ariane FG S; Bell; Catch; Ceando; Ethofol 500; Ethosan SC
+1335202-81-7,"benzenesulfonic acid, C10-13 alkyl derivs., calcium salts",3,6.47,21.55,7.88,25.1,1,H315; H318; H412,Moddevo; Moddus Start; Pixxaro EC
+64742-95-6,"Solvent naphtha (petroleum), light aromatic",8,10.16,20.4,138.56,230.68,6,EUH066; H224; H226; H304; H315; H335; H336; H411,Briotril 400 EC; Cyperb; Cyperb 100 W; Duotril 400 EC; Fastac 50; Mavrik; Mavrik 2F; Mavrik Vita
+371-47-1,"Maleic acid, disodium salt",1,5.88,19.6,5.88,19.6,0,H315; H317; H319; H335,Broadway (Tidl. Floramix Alpha)
+127-39-9,Diisobutyl Sodium Sulfosuccinate,1,1.86,18.59,1.86,18.59,0,H315; H318,Express ST
+32612-48-9,Ammonium Laureth Sulfate,1,5.04,15.12,5.04,15.12,0,H315; H319,Ariane FG S
+7757-82-6,Indhold (W/W): < 5 % CAS-nummer,2,0.0,13.17,0.0,13.17,0,,Cantus; Signum
+68439-49-6,"indånding (støv/tåge C16-18 alcohols, ethoxylated",3,7.46,11.97,56.16,109.37,1,H302; H318,Amistar; Amistar Gold; Mirador
+91078-64-7,Indhold (W/W): < 5 % CAS-nummer,1,0.0,10.74,0.0,10.74,0,H302; H318; H332; H412,Signum
+2809-21-4,Etidronic Acid,1,1.94,9.69,1.94,9.69,0,H290; H302; H318,SmartBayt Professionel
+10101-89-0,Trisodium phosphate dodecahydrate,6,3.67,8.8,4.06,9.58,1,H314; H315; H318; H319; H331; H335,Agros Tribenuron 50 SG; Express 50 SX; Express Gold 33 SX; Express Gold SX (tidl. CDQ SX); Express SX; Harmony Plus SX
+497-19-8,Sodium Carbonate,10,2.79,8.14,3.73,10.16,3,H319,Agros Tribenuron 50 SG; Ally SX; Express 50 SX; Express Gold 33 SX; Express Gold SX (tidl. CDQ SX); Express SX; Harmony 50 SX; Harmony Plus SX
+67762-39-4,UNPARSED_NAME_CHECK_SDS,1,6.8,7.33,6.8,7.33,0,H226,Talius
+26264-05-1,Index,1,4.06,5.41,4.06,5.41,0,H302; H315; H318,Trimaxx
+872-50-4,CAS-nummer,5,1.12,5.15,1.26,23.39,3,H315; H319; H335; H360; H360D,Pixxaro EC; Starane; Starane 180 S; Starane 333 HL; Tomahawk 180 EC
+107-41-5,"2-methyl-2,4-pentandiol",1,1.51,5.04,1.51,5.04,0,H315; H319; H361d,Ariane FG S
+55965-84-9,Kathon,1,0.0,4.24,0.0,4.24,0,H301; H311; H314; H317; H331; H400; H410,Goltix SC 700
+78330-21-9,"alcohols, C11-14-iso-, C13-rich, ethoxylated",4,1.71,4.01,264.53,297.75,1,H302; H318; H411; H412,Agil 100 EC; Catch; Maya; Xinca
+55871-00-6,Side 3 af 14 CAS-nummer,1,3.54,3.54,3.54,3.54,0,H400; H410,Galera
+68512-34-5,UNPARSED_NAME_CHECK_SDS,5,0.81,3.36,0.81,3.36,1,H319,Ally SX; Express Gold SX (tidl. CDQ SX); Nicanor SG (tidl. Nicanor); Nuance Max 75 WG; Nuance WG (tidl. Nuance)
+105859-97-0,Lignosulfonic acid,2,0.32,3.18,0.32,3.18,0,,Agros Tribenuron 50 SG; Express SX
+5949-29-1,"2-Hydroxy-1,2,3-propanetricarboxylic acid hydrate (1:1)",1,2.84,2.84,2.84,2.84,0,H319,Kaiso Sorbie
+25417-20-3,"butanol, sulfonated and neutralized by caustic soda",1,0.7,1.74,0.7,1.74,0,H302; H318; H332; H335,Tocalis (tidl. Callisto 50 WG)
+50-00-0,Formaldehyde,3,0.23,1.39,0.23,1.39,0,EUH071; H301; H302; H311; H314; H315; H317; H318; H319; H330; H331; H335; H341; H350,Cantus; Serrate; Signum
+91-20-3,CAS-nummer,7,0.14,0.9,0.14,11.21,4,H228; H302; H351; H400; H410,Opera; Opus; Starane; Starane 180 S; Tomahawk 180 EC; Topik; Zetrola
+577773-56-9,Morwet D 425,2,0.28,0.84,0.28,0.84,1,H319,Nuance Max 75 WG; Nuance WG (tidl. Nuance)
+61791-26-2,Polyethoxylated tallow amine (POEA surfactant),5,0.14,0.72,0.14,0.72,4,H302; H315; H318; H319; H400,Glyfonova 360 SL; Glyfonova Accelerator; Glyfosate 360 (tidl. TO Glyfosate 360); Roundup 3000; Roundup Max
+70750-47-9,xyethyl)methyl chlorider,1,0.14,0.72,0.14,0.72,0,H302; H314; H400; H410,Glyfonova Accelerator
+119432-41-6,polyaryphenyl sulfate ammonium salt,3,0.12,0.47,0.38,1.79,2,H315; H318; H319; H412,Metafol 700; Serrate; SweDane Metafol 700
+2682-20-4,Methylisothiazolinone,6,0.11,0.44,0.11,0.49,4,EUH071; H301; H311; H314; H317; H318; H330; H400; H410,Catch; MUSTANG Forte (tidl. CathForte/JunctionForte); Pictor Active; Primus; Primus XL; Stomp CS
+10043-52-4,Calcium Chloride,3,0.04,0.37,0.04,31.55,2,H319,Centium 36 CS; Clomate; Command CS
+7631-99-4,natriumnitrat,2,0.04,0.37,0.04,27.69,1,H271; H272; H302; H315; H319; H335,Centium 36 CS; Command CS
+71-36-3,Index,2,0.15,0.31,0.52,2.14,1,H226; H302; H315; H318; H335; H336,Bumper 25 EC; Lodin 200 EC
+11067-82-6,Sodium tetrapropylenebenzenesulfonate,1,0.03,0.25,0.03,0.25,0,H302; H315; H318; H412,Lexus
+8061-52-7,H318 - Forårsager alvorlig øjenskade. calcium lignosulfonate,2,0.17,0.17,0.17,0.17,0,H413,Maya; Xinca
+9004-34-6,Cellulose (carrier/thickener),2,0.04,0.12,0.04,369.83,1,,Bell; Primus
+14808-60-7,Index,1,0.0,0.09,0.0,0.09,0,,Pirimor 500 WG
+73665-22-2,C6-10 alkylethersulfat natriumsalt,1,0.01,0.03,0.01,0.03,0,H315; H318,Monitor
+196823-11-7,"Oxirane, methyl-, polymer with oxirane, monoisotridecyl ether, block (surfactant)",2,0.0,0.0,0.0,1434.33,2,H319,Balaya; Bell
+57-55-6,Propylene Glycol,11,0.0,0.0,1.42,889.52,11,,Bell; Ceando; Cyperb 100 W; Flexity; Flight Xtra; Fox 480 SC; Herbasan; Opus
+14433-76-2,"N,N-Dimethyldecan-1 amid",9,0.0,0.0,0.28,764.44,9,H315; H319; H335; H412,Balaya; Betanal Power; Folicur 250 EW; Folicur EC 250; Folicur EW 250; Folicur Xpert; Kemifam Power; Proline Xpert
+100-51-6,Benzyl Alcohol,1,0.0,0.0,0.0,436.01,1,H302; H312; H319; H332,Viverda
+6484-52-2,Ammonium nitrate,1,0.0,0.0,0.0,346.06,1,H272; H319,Medax Top
+308336-53-0,Indhold (W/W): < 10 % CAS-nummer,1,0.0,0.0,0.0,290.68,1,H315; H318; H412,Viverda
+10034-99-8,Magnesium Sulfate Heptahydrate,1,0.0,0.0,0.0,172.67,1,,Stomp CS
+68002-96-0,Indhold (W/W): < 25 % CAS-nummer,2,0.0,0.0,0.0,170.64,2,H330; H400,Opera; Opus
+97-99-4,Tetrahydrofurfuryl alcohol,1,0.0,0.0,48.01,144.02,1,H319,CUADRO 25 EC (tidl. CULTUS EC 25)
+102980-04-1,Indhold (W/W): < 5 % CAS-nummer,2,0.0,0.0,0.0,37.3,2,H319; H412,Opera; Pictor Active
+103818-93-5,Indhold (W/W): < 20 % CAS-nummer,1,0.0,0.0,0.0,33.03,1,H302; H318,Ceando
+112926-00-8,Silica,1,0.0,0.0,0.0,29.41,1,,Flight Xtra
+1570-64-5,H410 - Meget giftig med langvarige virkninger for vandlevende organismer. 4-chloro-2-methylphenol,7,0.0,0.0,24.36,24.36,7,H314; H331; H400,CERIDOR MCPA 750; M-750; Metaxon; NF-M 750; SweDane MCPA 750; SweDane MCPA-750; U46 M
+111-46-6,Diethylene Glycol,1,0.0,0.0,0.0,17.97,1,H302,Juventus 90
+107-21-1,Ethylene Glycol,4,0.0,0.0,6.23,9.52,4,H302,Ethofol 500; Metafol 700; Metafol 700 SC; SweDane Metafol 700
+9046-09-7,Tributylphenol polyglycolether,2,0.0,0.0,0.7,7.03,2,H315; H319; H411,Betanal Power; Kemifam Power
+616-45-5,2-Pyrrolidone,1,0.0,0.0,0.0,6.5,1,H319; H360D,Balaya
+68131-39-5,Fedtalkohol ethoxylate,2,0.0,0.0,0.32,3.17,2,H302; H318; H400,Biscaya OD 240; Ethofol 500
+39464-70-5,Phenol ethoxylatfosfatester,2,0.0,0.0,0.28,1.41,2,H318,Betanal Power; Kemifam Power
+73038-25-2,Tridecylalkohol ethoxylatfosfat,2,0.0,0.0,0.28,1.41,2,H315; H318; H411,Betanal Power; Kemifam Power
+68551-08-6,Indholdsstoffer ETHOXYLATED FATTY ALCOHOL 1-10%,1,0.0,0.0,0.1,0.98,1,,Metafol 700 SC
+141959-43-5,ALKYL NAPTHALENE SULFONIC ACID-FORMALDEHYDE CONDENSATE SODIUM SALT,1,0.0,0.0,0.1,0.98,1,,Metafol 700 SC
+126-73-8,Tributyl Phosphate,2,0.0,0.0,0.29,0.49,2,H302; H315; H351,Ethofol 500; Ethofol 500 SC
+128-37-0,"2,6-Di-tert-butyl-4-methylphenol",1,0.0,0.0,0.13,0.32,1,H400; H410,Biscaya OD 240
+7757-83-7,Natriumsulfit,1,0.0,0.0,0.0,0.24,1,,Roundup Max
+25322-68-3,Polyethylene glycol,2,0.0,0.0,0.0,0.1,2,,Folicur EC 250; Opus
+61789-86-4,UNPARSED_NAME_CHECK_SDS,1,0.0,0.0,0.0,0.0,1,,AVAUNT 150 EC
+1118-92-9,"N,N-Dimethyloctanamide",2,0.0,0.0,0.0,0.0,2,H315; H318; H335,Betanal Power; Kemifam Power
+7732-18-5,Vand,6,0.0,0.0,0.0,0.0,6,,Glyfosate 360 (tidl. TO Glyfosate 360); Jablo Glyfosat; Round Up; Roundup; Roundup 3000; Roundup Bio
+106232-83-1,Fatty alcohol polyglycol ether,1,0.0,0.0,0.0,0.0,1,,Mirador 250 SC
+37199-81-8,Sodium polycarboxylate CAS nr.,1,0.0,0.0,0.0,0.0,1,H315; H319; H400; H410,Savvy

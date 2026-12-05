@@ -1,0 +1,1622 @@
+{
+  "schema_version": "3.4.0-local-preview",
+  "aero_intensity": {
+    "island_km2": 88.0,
+    "island_ha": 8800,
+    "arable_ha": 6160,
+    "arable_pct": 70.0,
+    "total_formulations_t": 180.0,
+    "formulations_kg_per_km2": 2045.5,
+    "formulations_kg_per_arable_ha": 29.2,
+    "prosulfocarb_kg": 20006.4,
+    "prosulfocarb_ha": 25005.1,
+    "prosulfocarb_kg_per_km2": 227.3,
+    "diflufenican_ha": 43321.9,
+    "pfas_banned_2025_kg": 2560.2,
+    "pfas_banned_2025_ha": 68380.9
+  },
+  "waterworks_specs": {
+    "metadata": {
+      "title": "Ærø (Kommune 492) Municipal Waterworks Public Filtration & Treatment Specifications",
+      "compiled_date": "2026-12-05",
+      "compiler": "Foreningen Mannaz (CVR 46954483)",
+      "primary_sources": [
+        "Ærø Kommune Vandforsyningsplan 2017–2029 (adopted 2017-09-20)",
+        "Ærø Kommune Tilsynsrapporter 2021 (D2021-38355, D2021-29231, D2021-28333, D2021-29242)",
+        "Bilag 13 261125 Ærø Vand Status over vandkvalitet 2026 (HOHcon, 2026-11-25, 46 pp.)",
+        "Eurofins Miljø A/S AR-26-CA-26062720-01 (Marstal Afgang vandværk, 2026-07-08)",
+        "Eurofins Miljø A/S AR-26-CA-26062760-01 (Rise Afgang vandværk, 2026-07-08)",
+        "Rise Vandværk Forbrugerinformation januar 2026",
+        "Ærø Forsyning A/S official public statement (aeroeforsyning.dk/ydelser/drikkevand)",
+        "Søby Vandværk & Ærø Vandråd press release 2017-09-21 / 2019-05 (soeby-vandvaerk.dk/pressemeddelelse)",
+        "GEUS Jupiter Kommune 492 locked extract (eihwaz_v3_3_bundle.json)"
+      ]
+    },
+    "island_summary": {
+      "production_waterworks_n": 4,
+      "distribution_only_companies_n": 1,
+      "plants_with_activated_carbon_n": 1,
+      "plants_without_activated_carbon_n": 3,
+      "private_domestic_wells_est_n": 372,
+      "private_domestic_wells_est_m3_yr": 63240,
+      "verbatim_blending_admission_da": "Man bør ikke underkende at vores vandværker overholder grænseværdierne. Netop i kraft af vandbehandling og blanding imellem boringerne.",
+      "verbatim_blending_source_url": "https://aeroeforsyning.dk/ydelser/drikkevand"
+    },
+    "waterworks": [
+      {
+        "id": "81641",
+        "vfp_id": "82482",
+        "name": "Marstal Vandværk (Ærø Vand A/S)",
+        "ownership": "Municipal utility (Ærø Forsyning A/S)",
+        "abstraction_m3_yr_geus": 159099,
+        "permit_m3_yr_vfp": 215000,
+        "treatment_train": [
+          "Aeration (iltning)",
+          "6 open sand filters (3 pre-filters + 3 post-filters, 50 m3/h)",
+          "UV disinfection (stage 1)",
+          "2 activated carbon filters (AC-anlæg, 35 m3/h, upgraded to coconut-shell AquaSorb CS in 2020/2022)",
+          "UV disinfection (stage 2)"
+        ],
+        "has_activated_carbon": true,
+        "has_uv": true,
+        "has_reverse_osmosis": false,
+        "clean_water_storage_m3": "3x76 (steel, 2019) + 200 (underground)",
+        "blending_and_swaps": "Blends 3 raw-water mains (Rise, Nørremose, Ellenet); 2020-02-21 raw-water swap permit with Rise (receives DC/MDC wells 178.148 & 178.204; sends Thorup 178.206 & 178.207 to Rise).",
+        "latest_verified_finished_water": {
+          "date": "2026-07-08",
+          "lab": "Eurofins Miljø A/S",
+          "report_id": "AR-26-CA-26062720-01",
+          "sample_point": "Afgang vandværk (after flush)",
+          "exceedances_flagged": [
+            "NVOC: 4.6 mg/L (limit 4.0 mg/L)"
+          ],
+          "detected_synthetic_residues": {
+            "TFA_ug_l": 0.57,
+            "DMS_ug_l": 0.035,
+            "DMS_2025_exceedance_bilag13_ug_l": 0.12,
+            "R471811_ug_l": 0.029,
+            "PFOA_PFAS4_ug_l": 7.2e-05,
+            "PFAS4_2025_07_09_bilag13_ug_l": 0.00079
+          },
+          "removed_below_lod": [
+            "BAM (<0.01)",
+            "Desphenyl-chloridazon (<0.01)",
+            "Methyl-desphenyl-chloridazon (<0.01)"
+          ],
+          "inorganics": {
+            "Nitrate_mg_l": 7.2,
+            "Nitrite_mg_l": 0.0082,
+            "Uranium_ug_l": 0.7,
+            "Arsenic_ug_l": 0.25,
+            "Lead_ug_l": 0.051
+          }
+        },
+        "unverified_public_params": [
+          "Exact EBCT contact time and GAC tonnage",
+          "Exact post-2022 GAC replacement/regeneration dates",
+          "Final permit status of Aug 2025 AC renewal application"
+        ]
+      },
+      {
+        "id": "82864",
+        "vfp_id": "82864",
+        "name": "Rise Vandværk a.m.b.a.",
+        "ownership": "Private cooperative (alment vandværk)",
+        "abstraction_m3_yr_geus": 37455,
+        "permit_m3_yr_vfp": 110000,
+        "treatment_train": [
+          "Aeration (iltning)",
+          "2 closed pressure sand filters in series (20 m3/h, rebuilt 2014)"
+        ],
+        "has_activated_carbon": false,
+        "has_uv": false,
+        "has_reverse_osmosis": false,
+        "clean_water_storage_m3": "30 (steel tank, 2014)",
+        "blending_and_swaps": "Blends 5 boreholes + 2020/2021 raw-water swap with Marstal (sends DC/MDC boreholes 178.148 & 178.204 to Marstal AC; receives Thorup 178.206 & 178.207).",
+        "latest_verified_finished_water": {
+          "date": "2026-07-08",
+          "lab": "Eurofins Miljø A/S",
+          "report_id": "AR-26-CA-26062760-01",
+          "sample_point": "Afgang vandværk (after flush)",
+          "exceedances_flagged": [
+            "NVOC: 4.6 mg/L (limit 4.0 mg/L)"
+          ],
+          "detected_synthetic_residues": {
+            "TFA_ug_l": 0.66,
+            "Desphenyl_chloridazon_ug_l": 0.048,
+            "BAM_ug_l": 0.047,
+            "LM6_terbuthylazine_metabolite_ug_l": 0.02,
+            "R471811_ug_l": 0.016,
+            "Methyl_desphenyl_chloridazon_ug_l": 0.013,
+            "sum_5_non_tfa_metabolites_ug_l": 0.144,
+            "sum_6_including_tfa_ug_l": 0.804
+          },
+          "interference_note": "Eurofins p.7: Detection limit raised due to interference (LM2 reported <0.05 instead of <0.01 ug/L).",
+          "pfas4_ug_l": "<0.00005",
+          "inorganics": {
+            "Nitrate_mg_l": 11.0,
+            "Nitrite_mg_l": 0.0043,
+            "Uranium_ug_l": 5.5,
+            "Arsenic_ug_l": 0.55,
+            "Nickel_ug_l": 1.3,
+            "Cadmium_ug_l": 0.016
+          }
+        },
+        "unverified_public_params": [
+          "Post-2021 municipal inspection report status",
+          "Whether BEK 132/2013 risk assessment/action plan (missing in June 2021) was subsequently completed"
+        ]
+      },
+      {
+        "id": "82867",
+        "vfp_id": "82867",
+        "name": "Søby Vandværk (Andelsselskabet Søby Vandværk)",
+        "cvr": "30252411",
+        "ownership": "Private cooperative (alment vandværk)",
+        "abstraction_m3_yr_geus": 41957,
+        "permit_m3_yr_vfp": 75000,
+        "treatment_train": [
+          "Aeration (iltning)",
+          "2 closed pressure sand filters (50 m3/h, plant built 1954 / renovated 1992)"
+        ],
+        "has_activated_carbon": false,
+        "has_uv": false,
+        "has_reverse_osmosis": false,
+        "clean_water_storage_m3": "125 (2 underground tanks built 1952 & 1962, renovated 2004/2005)",
+        "blending_and_swaps": "Took affected boreholes out of service and blends remaining wells to comply after 2017 Desphenyl-chloridazon exceedance (0.11–0.22 ug/L).",
+        "latest_verified_finished_water": {
+          "date": "2025-07-09",
+          "source": "GEUS Jupiter Kommune 492",
+          "detected_synthetic_residues": {
+            "TFA_ug_l": 0.68,
+            "Desphenyl_chloridazon_ug_l": 0.075,
+            "Methyl_desphenyl_chloridazon_ug_l": 0.017
+          },
+          "inorganics": {
+            "Nitrate_mg_l": 9.1,
+            "Uranium_ug_l": 2.5,
+            "Arsenic_ug_l": 0.46,
+            "Nickel_ug_l": 0.46
+          }
+        },
+        "unverified_public_params": [
+          "2026 extended accredited lab report (Gruppe B)",
+          "Post-2021 municipal inspection report & current abstraction permit expiry post-2024"
+        ]
+      },
+      {
+        "id": "82863",
+        "vfp_id": "82863",
+        "name": "Ærøskøbing Vandværk A.m.b.a. (also supplies Bregninge Vandværk 82862)",
+        "cvr": "34356823",
+        "ownership": "Private cooperative (alment vandværk)",
+        "abstraction_m3_yr_geus": 60830,
+        "permit_m3_yr_vfp": 163000,
+        "treatment_train": [
+          "Aeration (iltning)",
+          "1 pre-filter + 2 closed steel pressure sand filters (installed 2007, 50 m3/h)"
+        ],
+        "has_activated_carbon": false,
+        "has_uv": false,
+        "has_reverse_osmosis": false,
+        "clean_water_storage_m3": "40 + 100–150 (ground tanks) + 120 (water tower)",
+        "blending_and_swaps": "Blends across 4–6 boreholes (active raw borehole 171.51_1 measured DC 0.11 ug/L > limit on 2026-10-06); permanently supplies Bregninge distribution network (~17,234 m3/yr).",
+        "latest_verified_finished_water": {
+          "date": "2025-07-09",
+          "source": "GEUS Jupiter Kommune 492",
+          "detected_synthetic_residues": {
+            "TFA_ug_l": 0.29,
+            "Desphenyl_chloridazon_ug_l": 0.056,
+            "Methyl_desphenyl_chloridazon_ug_l": 0.012
+          },
+          "inorganics": {
+            "Nitrate_mg_l": 12.0,
+            "Uranium_ug_l": 0.031,
+            "Arsenic_ug_l": 0.44
+          }
+        },
+        "unverified_public_params": [
+          "2026 extended accredited lab report (Gruppe B)",
+          "Post-2021 municipal inspection report & current abstraction permit expiry post-2022"
+        ]
+      }
+    ]
+  },
+  "deck_cards": [
+    {
+      "id": "prosulfocarb",
+      "group": "sprayed",
+      "rank": 1,
+      "name": "Prosulfocarb",
+      "chem_type": {
+        "da": "Herbicid (flygtigt)",
+        "en": "Herbicide (volatile)",
+        "es": "Herbicida (volátil)"
+      },
+      "status_badge": "approved_restricted",
+      "status_label": {
+        "da": "Godkendt (≥75% afdriftsdyser påkrævet)",
+        "en": "Approved (≥75% drift-reduction nozzles required)",
+        "es": "Aprobado (exige boquillas ≥75% antideriva)"
+      },
+      "kg": 20006.4,
+      "ha": 25005.1,
+      "kg_per_km2": 227.3,
+      "prods_n": 5,
+      "aero_water": {
+        "da": "n = 0 analyser i boringer & vandværker · n = 0 i luft/støv",
+        "en": "n = 0 borehole & tap assays · n = 0 in air/dust",
+        "es": "n = 0 análisis en pozos y grifos · n = 0 en aire/polvo"
+      },
+      "is_unmonitored": true,
+      "legal_vs_tox": {
+        "da": "Lovgrænse vand: 0,10 µg/L (administrativ enkeltstof-grænse, ikke luft- eller blandingsgrænse). Kendt for høj fordampning i efteråret (pesticidregn i DK; op til 274 ng/m³ i fransk landluft i PhytAtmo) og sprøjtes i formuleringer med upåviste petroleumsopløsningsmidler (n = 0).",
+        "en": "Water legal cap: 0.10 µg/L (administrative single-substance cap, zero air/mixture cap). Known for high autumn volatilization (drift onto Danish organic apple orchards; peaks up to 274 ng/m³ in French rural air via PhytAtmo) and applied in formulations containing unmonitored petroleum solvents (n = 0).",
+        "es": "Límite legal agua: 0,10 µg/L (tope administrativo por sustancia aislada; cero límite en aire o mezcla). Alta volatilización otoñal (deriva en huertos ecológicos daneses; picos hasta 274 ng/m³ en aire rural francés vía PhytAtmo) y aplicado con disolventes petroquímicos sin analizar (n = 0)."
+      },
+      "links": [
+        {
+          "label": "Atmo France / ANSES",
+          "url": "https://www.anses.fr/fr/content/pestiriv-resultats-etude-exposition-riverains-pesticides"
+        },
+        {
+          "label": "GEUS / SJI (Tab 2)",
+          "url": "#tab-tech"
+        }
+      ]
+    },
+    {
+      "id": "glyphosat",
+      "group": "sprayed",
+      "rank": 2,
+      "name": "Glyphosat (Glifosato)",
+      "chem_type": {
+        "da": "Herbicid",
+        "en": "Herbicide",
+        "es": "Herbicida"
+      },
+      "status_badge": "approved_contested",
+      "status_label": {
+        "da": "EU-fornyet til 2033 (omstridt)",
+        "en": "EU-renewed to 2033 (contested)",
+        "es": "Renovado UE hasta 2033 (cuestionado)"
+      },
+      "kg": 12830.3,
+      "ha": 24985.8,
+      "kg_per_km2": 145.8,
+      "prods_n": 36,
+      "aero_water": {
+        "da": "Moder-glyphosat n = 0 i 3.520 GEUS-boringer; AMPA < 0,01 µg/L i Marstal/Rise (08.07.2026)",
+        "en": "Parent glyphosate n = 0 in 3,520 GEUS boreholes; AMPA < 0.01 µg/L at Marstal/Rise (2026-07-08)",
+        "es": "Glifosato parental n = 0 en 3.520 pozos GEUS; AMPA < 0,01 µg/L en Marstal/Rise (08.07.2026)"
+      },
+      "is_unmonitored": true,
+      "legal_vs_tox": {
+        "da": "Lovgrænse vand: 0,10 µg/L (isoleret). EU SPRINT/Aparicio (2025) fandt glyphosat i 71 % af europæiske afføringsprøver (dobbelt så hyppigt som urin, 35 %), og Aparicio (2026) viste stærkere celletoksicitet i luftvejsorganoider for blandinger end enkeltstoffer. Kommercielle produkter indeholder tensioaktiver som ikke måles (n = 0).",
+        "en": "Water legal cap: 0.10 µg/L (isolated). EU SPRINT/Aparicio (2025) found glyphosate in 71% of European human feces (2× more often than urine, 35%), and Aparicio (2026) proved mixtures cause stronger airway-organoid viability loss than single compounds. Commercial formulations add untested surfactants (n = 0).",
+        "es": "Límite legal agua: 0,10 µg/L (aislado). EU SPRINT/Aparicio (2025) detectó glifosato en el 71 % de heces humanas europeas (el doble que en orina, 35 %), y Aparicio (2026) demostró mayor daño celular en organoides respiratorios con mezclas que con compuestos aislados. Los productos comerciales añaden tensioactivos sin medir (n = 0)."
+      },
+      "links": [
+        {
+          "label": "Aparicio 2025 (Feces DOI)",
+          "url": "https://doi.org/10.1016/j.envint.2025.110021"
+        },
+        {
+          "label": "Aparicio 2026 (Airway DOI)",
+          "url": "https://doi.org/10.1016/j.envint.2026.110524"
+        }
+      ]
+    },
+    {
+      "id": "mcpa",
+      "group": "sprayed",
+      "rank": 3,
+      "name": "MCPA",
+      "chem_type": {
+        "da": "Phenoxy-herbicid",
+        "en": "Phenoxy herbicide",
+        "es": "Herbicida fenoxi"
+      },
+      "status_badge": "approved",
+      "status_label": {
+        "da": "Godkendt i DK/EU",
+        "en": "Approved in DK/EU",
+        "es": "Aprobado en DK/UE"
+      },
+      "kg": 8835.0,
+      "ha": 4399.4,
+      "kg_per_km2": 100.4,
+      "prods_n": 11,
+      "aero_water": {
+        "da": "n = 0 i Ærøs GEUS-boringer (metabolit-screening i kataloget dækker ikke hele lasten)",
+        "en": "n = 0 in Ærø GEUS boreholes (catalog metabolite check does not cover full applied load)",
+        "es": "n = 0 en pozos GEUS de Ærø (vigilancia parcial no cubre la carga aplicada)"
+      },
+      "is_unmonitored": true,
+      "legal_vs_tox": {
+        "da": "Lovgrænse vand: 0,10 µg/L (enkeltstof). Høj mobilitet i vand; EFSA vurderer nyre- og leverpåvirkning kun isoleret uden blandingsfaktor (MAF) eller co-formuleringstest.",
+        "en": "Water legal cap: 0.10 µg/L (single substance). Highly water-mobile; EFSA evaluates renal/hepatic endpoints in isolation without any Mixture Assessment Factor (MAF) or commercial co-formulant testing.",
+        "es": "Límite legal agua: 0,10 µg/L (sustancia aislada). Alta movilidad en agua; la EFSA evalúa toxicidad renal y hepática solo de forma aislada, sin factor de mezcla (MAF) ni co-formulantes."
+      },
+      "links": [
+        {
+          "label": "GEUS GRUMO",
+          "url": "https://www.geus.dk/produkter-ydelser-og-faciliteter/data-og-kort/grundvandsovervaagning"
+        }
+      ]
+    },
+    {
+      "id": "boscalid",
+      "group": "sprayed",
+      "rank": 4,
+      "name": "Boscalid",
+      "chem_type": {
+        "da": "SDHI-fungicid (persistent)",
+        "en": "SDHI fungicide (persistent)",
+        "es": "Fungicida SDHI (persistente)"
+      },
+      "status_badge": "approved_alert",
+      "status_label": {
+        "da": "Godkendt · Høj persistens",
+        "en": "Approved · High persistence",
+        "es": "Aprobado · Alta persistencia"
+      },
+      "kg": 2222.4,
+      "ha": 23767.5,
+      "kg_per_km2": 25.3,
+      "prods_n": 6,
+      "aero_water": {
+        "da": "n = 0 i boringer, vandværker, luft & støv på Ærø",
+        "en": "n = 0 in boreholes, waterworks, air & dust on Ærø",
+        "es": "n = 0 en pozos, acueductos, aire y polvo en Ærø"
+      },
+      "is_unmonitored": true,
+      "legal_vs_tox": {
+        "da": "Lovgrænse vand: 0,10 µg/L, men testes aldrig på Ærø. Meget høj jordpersistens (DT50 > 200 dage) og SDHI-mitokondriehæmning; hyppigt påvist i europæisk indendørs støv i EU SPRINT-studiet.",
+        "en": "Water legal cap: 0.10 µg/L, yet never tested on Ærø. High soil persistence (DT50 > 200 days) and SDHI mitochondrial inhibition; frequently detected in European house dust in EU SPRINT.",
+        "es": "Límite legal agua: 0,10 µg/L, pero nunca analizado en Ærø. Muy alta persistencia en suelo (DT50 > 200 días) e inhibición mitocondrial SDHI; detectado frecuentemente en polvo doméstico europeo en EU SPRINT."
+      },
+      "links": [
+        {
+          "label": "EU SPRINT Dust 2023 (DOI)",
+          "url": "https://doi.org/10.1016/j.scitotenv.2023.167797"
+        }
+      ]
+    },
+    {
+      "id": "svovl",
+      "group": "sprayed",
+      "rank": 5,
+      "name": "Svovl (Azufre elemental / Sulfur)",
+      "chem_type": {
+        "da": "Mineralsk fungicid (økologi-godkendt)",
+        "en": "Mineral fungicide (organic-approved)",
+        "es": "Fungicida mineral (apto en ecológico)"
+      },
+      "status_badge": "neutral_mineral",
+      "status_label": {
+        "da": "Mineralsk · Medtaget for fuld gennemsigtighed",
+        "en": "Mineral · Shown for full mass transparency",
+        "es": "Mineral · Incluido por transparencia total"
+      },
+      "kg": 2007.8,
+      "ha": 35.9,
+      "kg_per_km2": 22.8,
+      "prods_n": 1,
+      "aero_water": {
+        "da": "Naturligt grundstof (sulfat måles rutinemæssigt: 93–110 mg/L vs. 250 mg/L grænse)",
+        "en": "Natural element (sulfate routinely measured: 93–110 mg/L vs. 250 mg/L cap)",
+        "es": "Elemento natural (sulfato medido rutinariamente: 93–110 mg/L vs. límite 250 mg/L)"
+      },
+      "is_unmonitored": false,
+      "legal_vs_tox": {
+        "da": "Viser hvorfor vægt alene ≠ giftighed: 2,0 t mineralsk svovl på 36 ha har lav kronisk vandtoksicitet sammenlignet med få hundrede kilo syntetiske PFAS-pesticider eller forbudte hormonskadelige stoffer længere nede på listen.",
+        "en": "Illustrates why weight alone ≠ toxicity: 2.0 t of mineral sulfur on 36 ha has low chronic water toxicity compared with smaller tonnages of synthetic PFAS-pesticides or banned reproductive toxicants below.",
+        "es": "Demuestra por qué el peso bruto por sí solo no equivale a toxicidad: 2,0 t de azufre mineral en 36 ha tienen baja toxicidad crónica en agua frente a cantidades menores de pesticidas PFAS o disruptores prohibidos más abajo."
+      },
+      "links": []
+    },
+    {
+      "id": "bromoxynil",
+      "group": "sprayed",
+      "rank": 6,
+      "name": "Bromoxynil",
+      "chem_type": {
+        "da": "Herbicid (FORBUDT i EU)",
+        "en": "Herbicide (BANNED in EU)",
+        "es": "Herbicida (PROHIBIDO en UE)"
+      },
+      "status_badge": "banned",
+      "status_label": {
+        "da": "FORBUDT I EU (2020/21) · Reproduktionstoksisk",
+        "en": "BANNED IN EU (2020/21) · Reproductive toxicant",
+        "es": "PROHIBIDO EN UE (2020/21) · Tóxico reproductivo"
+      },
+      "kg": 1698.4,
+      "ha": 17944.2,
+      "kg_per_km2": 19.3,
+      "prods_n": 8,
+      "aero_water": {
+        "da": "n = 0 i Ærøs boringer & vandværker trods 1,7 t udbragt i 10–30 års grundvandsvindue",
+        "en": "n = 0 in Ærø boreholes & taps despite 1.7 t sprayed inside the 10–30 yr aquifer window",
+        "es": "n = 0 en pozos y grifos de Ærø pese a 1,7 t aplicadas dentro del tránsito acuífero de 10–30 años"
+      },
+      "is_unmonitored": true,
+      "legal_vs_tox": {
+        "da": "EU trak godkendelsen tilbage pga. dokumenteret risiko for børns sundhed og fosterskade (Repr. 2 / øget toksicitet). Alligevel har Ærø nul målinger for stoffet og dets nedbrydningsprodukter i grundvandet.",
+        "en": "EU withdrew approval due to documented child health risk and developmental toxicity. Yet Ærø has zero groundwater measurements for bromoxynil or its transformation products.",
+        "es": "La UE retiró su aprobación por riesgo documentado para la salud infantil y toxicidad del desarrollo. Aun así, Ærø tiene cero mediciones en aguas subterráneas para bromoxinil o sus metabolitos."
+      },
+      "links": [
+        {
+          "label": "Grandjean 2008 (EU Neurotox DOI)",
+          "url": "https://doi.org/10.1186/1476-069X-7-50"
+        }
+      ]
+    },
+    {
+      "id": "diflufenican",
+      "group": "sprayed",
+      "rank": 7,
+      "name": "Diflufenican (PFAS-pesticid)",
+      "chem_type": {
+        "da": "Fluorholdigt herbicid · #1 sprøjtet areal",
+        "en": "Fluorinated herbicide · #1 sprayed area",
+        "es": "Herbicida fluorado · #1 en superficie"
+      },
+      "status_badge": "banned_2025",
+      "status_label": {
+        "da": "FORBUDT I DK JULI 2025 (TFA-danner)",
+        "en": "BANNED IN DK JULY 2025 (TFA precursor)",
+        "es": "PROHIBIDO EN DK JULIO 2025 (generador TFA)"
+      },
+      "kg": 1624.7,
+      "ha": 43321.9,
+      "kg_per_km2": 18.5,
+      "prods_n": 7,
+      "aero_water": {
+        "da": "Moder-diflufenican: n = 0 i boringer · Nedbrydningsprodukt TFA: PÅVIST i 4/4 vandværker (0,29–1,00 µg/L)",
+        "en": "Parent diflufenican: n = 0 in boreholes · Breakdown TFA: DETECTED in 4/4 waterworks (0.29–1.00 µg/L)",
+        "es": "Diflufenicán parental: n = 0 en pozos · Metabolito TFA: DETECTADO en 4/4 acueductos (0,29–1,00 µg/L)"
+      },
+      "is_unmonitored": true,
+      "legal_vs_tox": {
+        "da": "Miljøstyrelsen forbød 33 PFAS-pesticider i 2025 efter GEUS TriFluPest viste direkte TFA-udvaskning. Sprøjtet over 43.322 ha-behandlinger på Ærø (= 7× hele øens landbrugsareal). ECHA RAC foreslår i 2026 klassificering af TFA som Repr. 1B.",
+        "en": "Danish EPA banned 33 PFAS-pesticides in 2025 after GEUS TriFluPest proved direct TFA leaching. Sprayed across 43,322 ha-treatments on Ærø (= 7× the island's entire arable area). ECHA RAC 2026 proposes classifying TFA as Repr. 1B.",
+        "es": "Miljøstyrelsen prohibió 33 pesticidas PFAS en 2025 tras demostrar GEUS TriFluPest lixiviación directa de TFA. Aplicado en 43.322 ha-tratamientos en Ærø (= 7× toda la tierra cultivable de la isla). ECHA RAC 2026 propone clasificar el TFA como Repr. 1B."
+      },
+      "links": [
+        {
+          "label": "GEUS Rapport 2025/27 (TFA)",
+          "url": "https://www.geus.dk/om-geus/nyheder/nyhedsarkiv/2025/sep/pfas-pesticider-udvasker-tfa-til-grundvandet"
+        },
+        {
+          "label": "ECHA / TFA dossier",
+          "url": "#tab-external"
+        }
+      ]
+    },
+    {
+      "id": "prothioconazol",
+      "group": "sprayed",
+      "rank": 8,
+      "name": "Prothioconazol",
+      "chem_type": {
+        "da": "Triazol-fungicid · #2 sprøjtet areal",
+        "en": "Triazole fungicide · #2 sprayed area",
+        "es": "Fungicida triazol · #2 en superficie"
+      },
+      "status_badge": "approved_alert",
+      "status_label": {
+        "da": "Godkendt · Endokrin/udviklingsadvarsel",
+        "en": "Approved · Endocrine/dev. concern",
+        "es": "Aprobado · Alerta endocrina/desarrollo"
+      },
+      "kg": 1610.4,
+      "ha": 41127.8,
+      "kg_per_km2": 18.3,
+      "prods_n": 9,
+      "aero_water": {
+        "da": "Moder-prothioconazol & desthio: n = 0 i boringer (kun 1,2,4-triazol < 0,01 µg/L i Jul 2026)",
+        "en": "Parent prothioconazole & desthio: n = 0 in boreholes (only 1,2,4-triazole < 0.01 µg/L Jul 2026)",
+        "es": "Protioconazol parental y desthio: n = 0 en pozos (solo 1,2,4-triazol < 0,01 µg/L jul. 2026)"
+      },
+      "is_unmonitored": true,
+      "legal_vs_tox": {
+        "da": "Triazoler deler fælles virkningsmekanisme (hormonsyntese/udviklingstoksicitet), men reguleres enkeltvis ved 0,10 µg/L uden kumulativ grænse (EFSA CRA udskudt til 2030). Sprøjtet 41.128 ha-gange på Ærø.",
+        "en": "Triazoles share a common endocrine/developmental mode of action, yet are regulated one-by-one at 0.10 µg/L with no binding cumulative limit (EFSA CRA delayed to 2030). Applied across 41,128 ha-treatments on Ærø.",
+        "es": "Los triazoles comparten mecanismo endocrino y del desarrollo, pero se regulan de uno en uno a 0,10 µg/L sin límite acumulativo vinculante (CRA de EFSA aplazada a 2030). Aplicado en 41.128 ha-tratamientos en Ærø."
+      },
+      "links": [
+        {
+          "label": "EFSA CRA Roadmap (DOI)",
+          "url": "https://doi.org/10.2903/sp.efsa.2022.en-7555"
+        }
+      ]
+    },
+    {
+      "id": "ioxynil",
+      "group": "sprayed",
+      "rank": 9,
+      "name": "Ioxynil",
+      "chem_type": {
+        "da": "Herbicid (FORBUDT i EU)",
+        "en": "Herbicide (BANNED in EU)",
+        "es": "Herbicida (PROHIBIDO en UE)"
+      },
+      "status_badge": "banned",
+      "status_label": {
+        "da": "FORBUDT I EU (2015)",
+        "en": "BANNED IN EU (2015)",
+        "es": "PROHIBIDO EN UE (2015)"
+      },
+      "kg": 1573.7,
+      "ha": 15643.4,
+      "kg_per_km2": 17.9,
+      "prods_n": 5,
+      "aero_water": {
+        "da": "n = 0 i Ærøs boringer & vandværker (1,57 t udbragt før forbud, stadig i grundvandets 10–30 års transit)",
+        "en": "n = 0 in Ærø boreholes & taps (1.57 t applied pre-ban, still inside the 10–30 yr aquifer transit)",
+        "es": "n = 0 en pozos y grifos de Ærø (1,57 t aplicadas antes del veto, aún en el tránsito acuífero de 10–30 años)"
+      },
+      "is_unmonitored": true,
+      "legal_vs_tox": {
+        "da": "Udfaset i EU pga. mistanke om udviklings- og hormonforstyrrende toksicitet. Mangler helt i vandværkernes skærmkatalog.",
+        "en": "Phased out in EU over developmental and endocrine toxicity concerns. Completely absent from municipal waterworks screening.",
+        "es": "Retirado en la UE por toxicidad del desarrollo y disrupción endocrina. Ausente por completo del catálogo municipal de análisis."
+      },
+      "links": []
+    },
+    {
+      "id": "tebuconazol",
+      "group": "sprayed",
+      "rank": 12,
+      "name": "Tebuconazol",
+      "chem_type": {
+        "da": "Triazol-fungicid (Substitutionskandidat)",
+        "en": "Triazole fungicide (Candidate for Substitution)",
+        "es": "Fungicida triazol (Candidato a Sustitución)"
+      },
+      "status_badge": "approved_alert",
+      "status_label": {
+        "da": "Godkendt · EU-substitutionskandidat (Repr. 2)",
+        "en": "Approved · EU Candidate for Substitution (Repr. 2)",
+        "es": "Aprobado · Candidato a Sustitución UE (Repr. 2)"
+      },
+      "kg": 1207.1,
+      "ha": 34541.6,
+      "kg_per_km2": 13.7,
+      "prods_n": 13,
+      "aero_water": {
+        "da": "n = 0 i Ærøs boringer & vandværker (34.542 ha-behandlinger)",
+        "en": "n = 0 in Ærø boreholes & waterworks (34,542 ha-treatments)",
+        "es": "n = 0 en pozos y acueductos de Ærø (34.542 ha-tratamientos)"
+      },
+      "is_unmonitored": true,
+      "legal_vs_tox": {
+        "da": "Klassificeret Repr. 2 (mistænkt fosterskadelig) og persistent. Hyppigt fundet i europæisk indendørs støv (SPRINT 2023/2025) og i vand-cocktails sammen med øvrige triazoler uden kumulativ sikkerhedsgrænse.",
+        "en": "Classified Repr. 2 (suspected developmental toxicant) and persistent. Frequently detected in European indoor home dust (SPRINT 2023/2025) and water mixtures alongside other triazoles with no cumulative limit.",
+        "es": "Clasificado Repr. 2 (sospechoso de toxicidad del desarrollo) y persistente. Detectado con frecuencia en polvo doméstico europeo (SPRINT 2023/2025) junto a otros triazoles sin límite acumulativo."
+      },
+      "links": [
+        {
+          "label": "Aparicio 2025 (Home Dust DOI)",
+          "url": "https://doi.org/10.1016/j.envpol.2025.126208"
+        }
+      ]
+    },
+    {
+      "id": "epoxiconazol",
+      "group": "sprayed",
+      "rank": 17,
+      "name": "Epoxiconazol",
+      "chem_type": {
+        "da": "Triazol-fungicid (FORBUDT i EU)",
+        "en": "Triazole fungicide (BANNED in EU)",
+        "es": "Fungicida triazol (PROHIBIDO en UE)"
+      },
+      "status_badge": "banned",
+      "status_label": {
+        "da": "FORBUDT I EU (2020) · Carc. 2 & Repr. 1B",
+        "en": "BANNED IN EU (2020) · Carc. 2 & Repr. 1B",
+        "es": "PROHIBIDO EN UE (2020) · Carc. 2 y Repr. 1B"
+      },
+      "kg": 694.6,
+      "ha": 30489.3,
+      "kg_per_km2": 7.9,
+      "prods_n": 7,
+      "aero_water": {
+        "da": "n = 0 i Ærøs boringer & vandværker trods 30.489 ha-behandlinger",
+        "en": "n = 0 in Ærø boreholes & taps despite 30,489 ha-treatments",
+        "es": "n = 0 en pozos y grifos de Ærø pese a 30.489 ha-tratamientos"
+      },
+      "is_unmonitored": true,
+      "legal_vs_tox": {
+        "da": "Klassificeret Repr. 1B (formodet reproduktionstoksisk for mennesker) og Carc. 2. Selvom stoffet er forbudt siden 2020, ligger næsten 700 kg udbragt over 30.489 ha i Ærøs 10–30 årige grundvandsvindue — helt uden overvågning (n = 0).",
+        "en": "Classified Repr. 1B (presumed human reproductive toxicant) and Carc. 2. Although banned since 2020, nearly 700 kg applied over 30,489 ha sits inside Ærø's 10–30 yr aquifer transit window — completely unmonitored (n = 0).",
+        "es": "Clasificado Repr. 1B (presunto tóxico reproductivo humano) y Carc. 2. Aunque prohibido desde 2020, casi 700 kg aplicados en 30.489 ha transitan el acuífero de 10–30 años sin un solo análisis (n = 0)."
+      },
+      "links": []
+    },
+    {
+      "id": "fluopyram",
+      "group": "sprayed",
+      "rank": 18,
+      "name": "Fluopyram (PFAS-pesticid)",
+      "chem_type": {
+        "da": "Fluorholdigt SDHI-fungicid",
+        "en": "Fluorinated SDHI fungicide",
+        "es": "Fungicida SDHI fluorado"
+      },
+      "status_badge": "banned_2025",
+      "status_label": {
+        "da": "FORBUDT I DK 2025 (TFA-danner)",
+        "en": "BANNED IN DK 2025 (TFA precursor)",
+        "es": "PROHIBIDO EN DK 2025 (generador TFA)"
+      },
+      "kg": 611.6,
+      "ha": 14380.1,
+      "kg_per_km2": 7.0,
+      "prods_n": 1,
+      "aero_water": {
+        "da": "Moder-fluopyram: n = 0 i boringer · TFA: PÅVIST i 4/4 vandværker",
+        "en": "Parent fluopyram: n = 0 in boreholes · TFA: DETECTED in 4/4 waterworks",
+        "es": "Fluopiram parental: n = 0 en pozos · TFA: DETECTADO en 4/4 acueductos"
+      },
+      "is_unmonitored": true,
+      "legal_vs_tox": {
+        "da": "Trukket tilbage i Danmark i 2025 pga. TFA-udvaskning til grundvandet (GEUS TriFluPest). 4.893 L Propulse SE 250 udbragt på 14.380 ha på Ærø.",
+        "en": "Withdrawn in Denmark in 2025 over TFA groundwater leaching (GEUS TriFluPest). 4,893 L of Propulse SE 250 applied across 14,380 ha on Ærø.",
+        "es": "Retirado en Dinamarca en 2025 por lixiviación de TFA al acuífero (GEUS TriFluPest). 4.893 L de Propulse SE 250 aplicados en 14.380 ha en Ærø."
+      },
+      "links": [
+        {
+          "label": "GEUS TriFluPest 2025",
+          "url": "https://www.geus.dk/om-geus/nyheder/nyhedsarkiv/2025/sep/pfas-pesticider-udvasker-tfa-til-grundvandet"
+        }
+      ]
+    },
+    {
+      "id": "pfas_still_approved",
+      "group": "sprayed",
+      "rank": 19,
+      "name": "Lambda-cyhalothrin · Pyroxsulam · Picolinafen",
+      "chem_type": {
+        "da": "3 PFAS-pesticider STADIG GODKENDT (31,3% af PFAS-last)",
+        "en": "3 PFAS-pesticides STILL APPROVED (31.3% of PFAS load)",
+        "es": "3 pesticidas PFAS AÚN APROBADOS (31,3% carga PFAS)"
+      },
+      "status_badge": "approved_alert",
+      "status_label": {
+        "da": "STADIG LOVLIGT I 2026–2027 (GEUS 1,8 mio. kr. undersøgelse)",
+        "en": "STILL LEGAL IN 2026–2027 (GEUS DKK 1.8M review)",
+        "es": "AÚN LEGAL EN 2026–2027 (bajo revisión GEUS)"
+      },
+      "kg": 213.1,
+      "ha": 31491.3,
+      "kg_per_km2": 2.4,
+      "prods_n": 8,
+      "aero_water": {
+        "da": "n = 0 i Ærøs boringer & vandværker · Lav vægt, men ekstremt høj biologisk potens",
+        "en": "n = 0 in Ærø boreholes & taps · Low mass, yet very high biological potency",
+        "es": "n = 0 en pozos y grifos de Ærø · Baja masa, pero altísima potencia biológica"
+      },
+      "is_unmonitored": true,
+      "legal_vs_tox": {
+        "da": "Udgør 5.426 kg/L handelsvarer (31,3% af Ærøs samlede 11-stofs PFAS-pesticidlast, bl.a. Karate 2,5 WG, Broadway, Flight Xtra). Eksempel på at lav kilo-mængde ikke betyder lav risiko — fortsætter lovligt, mens 4/4 vandværker allerede måler TFA.",
+        "en": "Accounts for 5,426 kg/L of commercial products (31.3% of Ærø's combined 11-active fluorinated load: Karate 2,5 WG, Broadway, Flight Xtra). Proves low kg ≠ low potency — legally sprayed while 4/4 taps already test TFA-positive.",
+        "es": "Representan 5.426 kg/L comerciales (31,3 % de la carga de pesticidas PFAS en Ærø: Karate 2,5 WG, Broadway, Flight Xtra). Prueba que pocos kilos no equivalen a bajo riesgo: siguen legales mientras 4/4 acueductos ya miden TFA."
+      },
+      "links": [
+        {
+          "label": "Juridisk krydstjek (Tab 2)",
+          "url": "#tab-tech"
+        }
+      ]
+    },
+    {
+      "id": "tfa_tap",
+      "group": "detected",
+      "rank": 101,
+      "name": "TFA (Trifluoreddikesyre · PFAS C2)",
+      "chem_type": {
+        "da": "Ultrakort PFAS-nedbrydningsprodukt (PÅVIST I 4/4 VÆRKER)",
+        "en": "Ultrashort PFAS breakdown product (DETECTED IN 4/4 PLANTS)",
+        "es": "PFAS ultracorto persistente (DETECTADO EN 4/4 PLANTAS)"
+      },
+      "status_badge": "detected_all",
+      "status_label": {
+        "da": "PÅVIST I ALLE 4 VANDVÆRKER · PASSERER KULFILTER",
+        "en": "DETECTED IN ALL 4 WATERWORKS · PASSES CARBON",
+        "es": "DETECTADO EN 4/4 ACUEDUCTOS · ATRAVIESA CARBÓN"
+      },
+      "kg": null,
+      "ha": null,
+      "kg_per_km2": null,
+      "prods_n": 21,
+      "aero_water": {
+        "da": "Færdigt vand 2026/25: Marstal 0,57 · Rise 0,66 (1,00 i 2025) · Søby 0,68 · Ærøskøbing 0,29 µg/L",
+        "en": "Finished tap 2026/25: Marstal 0.57 · Rise 0.66 (1.00 in 2025) · Søby 0.68 · Ærøskøbing 0.29 µg/L",
+        "es": "Agua terminada 2026/25: Marstal 0,57 · Rise 0,66 (1,00 en 2025) · Søby 0,68 · Ærøskøbing 0,29 µg/L"
+      },
+      "is_unmonitored": false,
+      "legal_vs_tox": {
+        "da": "DK hævede grænsen 90× i 2022 (0,1 → 9,0 µg/L; selv Bilag 13 s. 3 skriver 'måske sat for højt'). 3/4 værker ligger over EU's 0,50 µg/L PFAS-Total reference. ECHA RAC foreslår i 2026 Repr. 1B. Passerer ufiltreret gennem Marstals kulfilter.",
+        "en": "DK raised its cap 90× in 2022 (0.1 → 9.0 µg/L; even Bilag 13 p. 3 notes 'possibly set too high'). 3/4 works exceed EU's 0.50 µg/L PFAS-Total reference. ECHA RAC 2026 proposes Repr. 1B. Passes unfiltered through Marstal's carbon filter.",
+        "es": "Dinamarca subió el límite 90× en 2022 (0,1 → 9,0 µg/L; incluso Bilag 13 p. 3 admite 'quizá fijado demasiado alto'). 3/4 plantas superan la referencia UE de 0,50 µg/L PFAS-Total. ECHA RAC 2026 propone Repr. 1B. Atraviesa el carbón activado de Marstal."
+      },
+      "links": [
+        {
+          "label": "Eurofins Marstal/Rise 08.07.2026",
+          "url": "#tab-external"
+        }
+      ]
+    },
+    {
+      "id": "dms_r471811",
+      "group": "detected",
+      "rank": 102,
+      "name": "DMS & R471811 (Gennembrud gennem kulfilter)",
+      "chem_type": {
+        "da": "Polære pesticid-metabolitter (Marstal & Rise)",
+        "en": "Polar pesticide metabolites (Marstal & Rise)",
+        "es": "Metabolitos polares de pesticidas (Marstal y Rise)"
+      },
+      "status_badge": "breakthrough",
+      "status_label": {
+        "da": "BRYDER GENNEM KULFILTER (DMS > GRV. I 2025)",
+        "en": "BREAKS THROUGH CARBON (DMS > LIMIT IN 2025)",
+        "es": "ATRAVIESA CARBÓN (DMS > LÍMITE EN 2025)"
+      },
+      "kg": null,
+      "ha": null,
+      "kg_per_km2": null,
+      "prods_n": null,
+      "aero_water": {
+        "da": "Marstal (efter 2× AC, 08.07.2026): DMS 0,035 µg/L (0,120 µg/L > grænse i 2025!) · R471811 0,029 µg/L · Rise: R471811 0,016 µg/L",
+        "en": "Marstal (after 2× AC, 2026-07-08): DMS 0.035 µg/L (0.120 µg/L > limit in 2025!) · R471811 0.029 µg/L · Rise: R471811 0.016 µg/L",
+        "es": "Marstal (tras 2× AC, 08.07.2026): DMS 0,035 µg/L (0,120 µg/L > límite en 2025) · R471811 0,029 µg/L · Rise: R471811 0,016 µg/L"
+      },
+      "is_unmonitored": false,
+      "legal_vs_tox": {
+        "da": "Beviser at kulfiltre mættes og er midlertidige: Bilag 13 s. 14 erkender usikker holdbarhed over tid og 'mulig mætning af AC-kullene med DMS'; s. 15 fastslår at R471811 ikke tilbageholdes. Samtidig belaster NVOC 4,6 mg/L kullets porer.",
+        "en": "Proves carbon filters saturate and are temporary fixes: Bilag 13 p. 14 concedes uncertain durability over time and 'possible carbon saturation with DMS'; p. 15 confirms R471811 is not retained. Concurrent NVOC 4.6 mg/L fouls carbon pores.",
+        "es": "Demuestra que los filtros de carbón se saturan y son temporales: Bilag 13 p. 14 reconoce durabilidad incierta y posible saturación del carbón por DMS; p. 15 confirma que R471811 no se retiene. Además, NVOC 4,6 mg/L compite por los poros del carbón."
+      },
+      "links": [
+        {
+          "label": "Bilag 13 / Filtración (Tab 3)",
+          "url": "#tab-external"
+        }
+      ]
+    },
+    {
+      "id": "rise_6_cocktail",
+      "group": "detected",
+      "rank": 103,
+      "name": "DC · BAM · LM6 · R471811 · MDC + TFA (Rise 6-stofs blanding)",
+      "chem_type": {
+        "da": "6 samtidige metabolitter i færdigt vand (08.07.2026)",
+        "en": "6 simultaneous metabolites in finished water (2026-07-08)",
+        "es": "6 metabolitos simultáneos en agua terminada (08.07.2026)"
+      },
+      "status_badge": "cocktail",
+      "status_label": {
+        "da": "BLANDINGSEFFEKT · 6 STOFFER SAMTIDIG (0,804 µg/L)",
+        "en": "BLENDING EFFECT · 6 RESIDUES AT ONCE (0.804 µg/L)",
+        "es": "EFECTO MEZCLA · 6 RESIDUOS A LA VEZ (0,804 µg/L)"
+      },
+      "kg": null,
+      "ha": null,
+      "kg_per_km2": null,
+      "prods_n": null,
+      "aero_water": {
+        "da": "Rise afgang (08.07.2026, kun sandfilter): TFA 0,66 + DC 0,048 + BAM 0,047 + LM6 0,020 + R471811 0,016 + MDC 0,013 = 0,804 µg/L (+ LM2 detektionsgrænse hævet 5× pga. interferens)",
+        "en": "Rise exit (2026-07-08, sand-only): TFA 0.66 + DC 0.048 + BAM 0.047 + LM6 0.020 + R471811 0.016 + MDC 0.013 = 0.804 µg/L (+ LM2 LOD raised 5× due to interference)",
+        "es": "Salida Rise (08.07.2026, solo arena): TFA 0,66 + DC 0,048 + BAM 0,047 + LM6 0,020 + R471811 0,016 + MDC 0,013 = 0,804 µg/L (+ LM2 con límite elevado 5× por interferencia)"
+      },
+      "is_unmonitored": false,
+      "legal_vs_tox": {
+        "da": "Hvert enkelt ikke-TFA stof ligger under 0,10 µg/L (sum 0,144 µg/L), så prøven får grønt stempel — mens borgerne modtager 6 syntetiske nedbrydningsstoffer samtidigt uden nogen valideret blandingstoksikologisk grænse (CRA). Aparicio (2020) viste samme mønster globalt (73% over sumgrænse når kun 7,4% brød enkeltgrænsen).",
+        "en": "Each individual non-TFA compound sits below 0.10 µg/L (sum 0.144 µg/L), passing single-line checks — while residents receive 6 synthetic metabolites simultaneously with zero validated mixture safety limit (CRA). Aparicio (2020) documented the same masking globally (73% > sum when only 7.4% > single cap).",
+        "es": "Cada metabolito no-TFA queda bajo 0,10 µg/L (suma 0,144 µg/L), pasando el control individual — mientras los residentes reciben 6 residuos sintéticos a la vez sin umbral regulatorio acumulativo (CRA). Aparicio (2020) documentó el mismo enmascaramiento (73 % > suma cuando solo 7,4 % superaba el límite individual)."
+      },
+      "links": [
+        {
+          "label": "Aparicio 2020 (Water Mixtures DOI)",
+          "url": "https://doi.org/10.1007/s42452-020-2513-x"
+        }
+      ]
+    },
+    {
+      "id": "pfas4_tap",
+      "group": "detected",
+      "rank": 104,
+      "name": "PFAS-4 (PFOA · PFOS · PFNA · PFHxS)",
+      "chem_type": {
+        "da": "Bioakkumulerende evighedskemikalier",
+        "en": "Bioaccumulative forever chemicals",
+        "es": "Químicos eternos bioacumulativos"
+      },
+      "status_badge": "detected_trace",
+      "status_label": {
+        "da": "RÅBORING G9: 6,1 ng/L (>3× GRV.) · GRIFO 2026: 0,072 ng/L",
+        "en": "RAW WELL G9: 6.1 ng/L (>3× CAP) · TAP 2026: 0.072 ng/L",
+        "es": "POZO CRUDO G9: 6,1 ng/L (>3× LÍM.) · GRIFO 2026: 0,072 ng/L"
+      },
+      "kg": null,
+      "ha": null,
+      "kg_per_km2": null,
+      "prods_n": null,
+      "aero_water": {
+        "da": "Marstal råboring G9 (178.202): 6,1 ng/L (2022) · Færdigt vand: 0,790 ng/L (jul. 2025) → 0,072 ng/L (0,000072 µg/L, 08.07.2026) efter drosling af G9 · Rise: < 0,05 ng/L",
+        "en": "Marstal raw well G9 (178.202): 6.1 ng/L (2022) · Finished tap: 0.790 ng/L (Jul 2025) → 0.072 ng/L (0.000072 µg/L, 2026-07-08) after throttling G9 · Rise: < 0.05 ng/L",
+        "es": "Pozo crudo G9 Marstal (178.202): 6,1 ng/L (2022) · Agua terminada: 0,790 ng/L (jul. 2025) → 0,072 ng/L (0,000072 µg/L, 08.07.2026) tras reducir G9 · Rise: < 0,05 ng/L"
+      },
+      "is_unmonitored": false,
+      "legal_vs_tox": {
+        "da": "Danmark skar grænsen 50× i 2021 (100 → 2,0 ng/L) efter EFSA 2020. Alligevel vurderer Grandjean & Budtz-Jørgensen (SDU 2023) at EFSA's TWI er ~10× for lempelig, Grandjean (2024, danske voksne 50–69 år) viste nedsat booster-antistofrespons, og Hu/Grandjean (2019) fandt at 60–94% af organisk fluor (EOF) er usynligt i målrettede PFAS-paneler.",
+        "en": "Denmark cut its cap 50× in 2021 (100 → 2.0 ng/L) following EFSA 2020. Yet Grandjean & Budtz-Jørgensen (SDU 2023) argue EFSA's TWI remains ~10× too lenient, Grandjean (2024, Danish adults aged 50–69) linked serum PFAS to lower booster antibody rises, and Hu/Grandjean (2019) showed 60–94% of organic fluorine (EOF) goes unseen by targeted PFAS panels.",
+        "es": "Dinamarca redujo el límite 50× en 2021 (100 → 2,0 ng/L) tras EFSA 2020. Aun así, Grandjean y Budtz-Jørgensen (SDU 2023) demuestran que el TWI de EFSA sigue ~10× alto; Grandjean (2024, adultos daneses de 50–69 años) observó menor respuesta inmune a dosis de refuerzo, y Hu/Grandjean (2019) halló que 60–94 % del flúor orgánico (EOF) escapa a paneles dirigidos."
+      },
+      "links": [
+        {
+          "label": "Grandjean 2023 (BMDL DOI)",
+          "url": "https://doi.org/10.1186/s12940-023-00985-w"
+        },
+        {
+          "label": "Grandjean 2024 (DK Adults DOI)",
+          "url": "https://doi.org/10.1016/j.envres.2024.120039"
+        },
+        {
+          "label": "Hu & Grandjean 2019 (EOF DOI)",
+          "url": "https://doi.org/10.1289/ehp4093"
+        }
+      ]
+    },
+    {
+      "id": "coformulants_113",
+      "group": "detected",
+      "rank": 105,
+      "name": "Industrielle Co-formulanter (113 REACH CAS)",
+      "chem_type": {
+        "da": "Opløsningsmidler & tensioaktiver (≥58,8% af sprøjtelasten)",
+        "en": "Solvents & surfactants (≥58.8% of sprayed load)",
+        "es": "Disolventes y tensioactivos (≥58,8% de la carga)"
+      },
+      "status_badge": "secret_blind",
+      "status_label": {
+        "da": "≥105,8 t (AFLEDT MINIMUM) · n = 0 I BORINGER · HANDELSHEMMELIGHED",
+        "en": "≥105.8 t (DERIVED FLOOR) · n = 0 IN WELLS · TRADE SECRET",
+        "es": "≥105,8 t (COTA MÍNIMA) · n = 0 EN POZOS · SECRETO COMERCIAL"
+      },
+      "kg": 105800.0,
+      "ha": null,
+      "kg_per_km2": 1202.3,
+      "prods_n": 223,
+      "aero_water": {
+        "da": "n = 0 laboratorieanalyser i samtlige 3.520 GEUS-boringsposter og vandværkskataloger",
+        "en": "n = 0 lab assays across all 3,520 GEUS borehole records and waterworks catalogs",
+        "es": "n = 0 análisis en los 3.520 registros de pozos GEUS y catálogos de acueductos"
+      },
+      "is_unmonitored": true,
+      "legal_vs_tox": {
+        "da": "Afledt minimumsmasse (180,0 t handelsvarer minus 66,6 t aktivstof minus 7,7 t uden enhed). Indeholder bl.a. C9-aromater (3,2–5,9 t), Ca-DDBSA og 2-ethylhexyl-laktat. Lovligt skjult under REACH afsnit 3.2; EU 2026/1120 forbyder 12 stoffer/urenheder (cumen, 1,4-dioxan m.fl.) men med overgangsfrist til 2028–2029. Aparicio (2025/26) påviste synergisten piperonylbutoxid i husstøv og luftvejscelletoksicitet.",
+        "en": "Derived minimum mass (180.0 t commercial minus 66.6 t active minus 7.7 t missing-unit). Includes C9 aromatics (3.2–5.9 t), Ca-DDBSA, and 2-ethylhexyl lactate. Legally concealed under REACH Sec. 3.2; Reg. (EU) 2026/1120 bans 12 co-formulants/impurities (cumene, 1,4-dioxane, etc.) with 2028–2029 grace periods. Aparicio (2025/26) detected synergist piperonyl butoxide in home dust and airway cytotoxicity.",
+        "es": "Masa mínima derivada (180,0 t comerciales menos 66,6 t IA menos 7,7 t sin unidad). Incluye aromáticos C9 (3,2–5,9 t), Ca-DDBSA y lactato de 2-etilhexilo. Oculto legalmente bajo REACH Sec. 3.2; el Reg. (UE) 2026/1120 prohíbe 12 co-formulantes/impurezas (cumeno, 1,4-dioxano, etc.) pero da gracia hasta 2028–2029. Aparicio (2025/26) detectó el sinergista butóxido de piperonilo en polvo doméstico y toxicidad respiratoria."
+      },
+      "links": [
+        {
+          "label": "113 CAS Database (Tab 2)",
+          "url": "#tab-tech"
+        },
+        {
+          "label": "Aparicio 2026 (Airway DOI)",
+          "url": "https://doi.org/10.1016/j.envint.2026.110524"
+        }
+      ]
+    }
+  ],
+  "glossary": {
+    "ug_l": {
+      "term": "µg/L",
+      "title": {
+        "da": "Mikrogram pr. liter (µg/L)",
+        "en": "Micrograms per liter (µg/L)",
+        "es": "Microgramos por litro (µg/L)"
+      },
+      "scale": {
+        "da": "1 µg/L = 1 milliardtedel (1 ppb) ≈ 1 dråbe i en 50.000-liters tankvogn (~200 badekar). 1 µg/L = 1.000 ng/L.",
+        "en": "1 µg/L = 1 part per billion (ppb) ≈ 1 drop in a 50,000-liter tanker truck (~200 bathtubs). 1 µg/L = 1,000 ng/L.",
+        "es": "1 µg/L = 1 parte por mil millones (ppb) ≈ 1 gota en un camión cisterna de 50.000 L (~200 bañeras). 1 µg/L = 1.000 ng/L."
+      },
+      "why": {
+        "da": "Hvorfor betyder så små tal noget? Hormoner og miljøgifte virker biologisk i nano- til mikrogram-området, og drikkevand indtages hver eneste dag hele livet sammen med mad, luft og støv. EU's grænse på 0,10 µg/L for enkeltpesticider blev fastsat i 1980 som målegrænse — ikke som toksikologisk nul-risiko.",
+        "en": "Why do such tiny numbers matter? Hormones and bioactive chemicals act at nanogram-to-microgram levels, and tap water is consumed daily for decades alongside food, air, and dust. Europe's 0.10 µg/L pesticide cap was set in 1980 as an analytical detection surrogate — not a proven biological zero-risk floor.",
+        "es": "¿Por qué importan cantidades tan pequeñas? Las hormonas y muchos tóxicos actúan biológicamente a escala de nanogramos y microgramos, y el agua se consume cada día durante décadas junto con alimentos, aire y polvo. El tope europeo de 0,10 µg/L nació en 1980 como umbral técnico de detección, no como límite toxicológico de riesgo cero."
+      }
+    },
+    "ng_l": {
+      "term": "ng/L",
+      "title": {
+        "da": "Nanogram pr. liter (ng/L)",
+        "en": "Nanograms per liter (ng/L)",
+        "es": "Nanogramos por litro (ng/L)"
+      },
+      "scale": {
+        "da": "1 ng/L = 0,001 µg/L (1 billiontedel, ppt) ≈ 1 dråbe i 20 olympiske svømmebassiner. Eksempel: 0,072 ng/L = 0,000072 µg/L.",
+        "en": "1 ng/L = 0.001 µg/L (1 part per trillion, ppt) ≈ 1 drop in 20 Olympic swimming pools. Example: 0.072 ng/L = 0.000072 µg/L.",
+        "es": "1 ng/L = 0,001 µg/L (1 parte por billón, ppt) ≈ 1 gota en 20 piscinas olímpicas. Ejemplo: 0,072 ng/L = 0,000072 µg/L."
+      },
+      "why": {
+        "da": "Danmarks lovgrænse for PFAS-4 er kun 2,0 ng/L (0,002 µg/L), fordi langkædede PFAS udskilles ekstremt langsomt (halveringstid på flere år i menneskeblod) og ophobes over tid. Sammenlign altid i samme enhed!",
+        "en": "Denmark's legal cap for PFAS-4 is just 2.0 ng/L (0.002 µg/L) because long-chain PFAS clear extremely slowly (multi-year half-life in human blood) and bioaccumulate. Always compare values in the same unit!",
+        "es": "El límite legal danés para PFAS-4 es de apenas 2,0 ng/L (0,002 µg/L) porque los PFAS de cadena larga tardan años en eliminarse de la sangre humana y se bioacumulan. Compare siempre usando la misma unidad."
+      }
+    },
+    "mg_l": {
+      "term": "mg/L",
+      "title": {
+        "da": "Milligram pr. liter (mg/L)",
+        "en": "Milligrams per liter (mg/L)",
+        "es": "Miligramos por litro (mg/L)"
+      },
+      "scale": {
+        "da": "1 mg/L = 1.000 µg/L = 1.000.000 ng/L (1 del pr. million, ppm). Bruges til nitrat og NVOC.",
+        "en": "1 mg/L = 1,000 µg/L = 1,000,000 ng/L (1 part per million, ppm). Used for nitrate and NVOC.",
+        "es": "1 mg/L = 1.000 µg/L = 1.000.000 ng/L (1 parte por millón, ppm). Usado para nitrato y NVOC."
+      },
+      "why": {
+        "da": "Når NVOC måler 4,6 mg/L (= 4.600 µg/L), er der tusindvis af gange mere opløst organisk stof end pesticider i vandet — hvilket konkurrerer om porerne og mætter kulfiltre hurtigere.",
+        "en": "When NVOC measures 4.6 mg/L (= 4,600 µg/L), dissolved organic carbon is thousands of times more abundant than trace pesticides — competing directly for carbon pores and accelerating filter saturation.",
+        "es": "Cuando el NVOC marca 4,6 mg/L (= 4.600 µg/L), hay miles de veces más materia orgánica disuelta que pesticidas traza, compitiendo por los poros del carbón activado y acelerando su saturación."
+      }
+    },
+    "ha": {
+      "term": "ha / ha-app",
+      "title": {
+        "da": "Hektar & hektar-behandlinger",
+        "en": "Hectares & hectare-applications",
+        "es": "Hectáreas y hectáreas-aplicación"
+      },
+      "scale": {
+        "da": "1 ha = 10.000 m² (~1,4 fodboldbaner). Hele Ærø er 8.800 ha (88 km²), heraf 6.160 ha (70%) opdyrket landbrugsjord.",
+        "en": "1 ha = 10,000 m² (~1.4 football pitches). All of Ærø is 8,800 ha (88 km²), of which 6,160 ha (70%) is arable farmland.",
+        "es": "1 ha = 10.000 m² (~1,4 campos de fútbol). Toda Ærø mide 8.800 ha (88 km²), de las cuales 6.160 ha (70 %) son tierra agrícola cultivable."
+      },
+      "why": {
+        "da": "Hektar-behandlinger tæller hver sprøjteoverkørsel: 43.322 ha diflufenican svarer til at dække hele Ærøs dyrkede areal 7 gange (2010–2023), og samlet 431.649 ha-behandlinger svarer til ~70 overkørsler.",
+        "en": "Hectare-applications count every spray pass: 43,322 ha of diflufenican equals spraying Ærø's entire arable land 7 times (2010–2023); 431,649 total ha-treatments equals ~70 full-island passes.",
+        "es": "Las hectáreas-aplicación suman cada pasada: 43.322 ha de diflufenicán equivalen a rociar toda la tierra cultivable de Ærø 7 veces (2010–2023); 431.649 ha-tratamientos totales equivalen a ~70 pasadas completas."
+      }
+    },
+    "n0": {
+      "term": "n = 0 vs. < LOD",
+      "title": {
+        "da": "Forskellen på n = 0 (aldrig testet) og < LOD",
+        "en": "Difference between n = 0 (never tested) and < LOD",
+        "es": "Diferencia entre n = 0 (nunca analizado) y < LOD"
+      },
+      "scale": {
+        "da": "< LOD = laboratoriet testede stoffet, og det lå under detektionsgrænsen. n = 0 = prøven blev aldrig analyseret for stoffet.",
+        "en": "< LOD = the laboratory tested for the chemical and found it below the detection limit. n = 0 = no laboratory test was ever ordered.",
+        "es": "< LOD = el laboratorio analizó la sustancia y estuvo bajo el límite de detección. n = 0 = nunca se ordenó esa prueba."
+      },
+      "why": {
+        "da": "Fravær af målinger (n = 0) er dokumentation for en overvågningsblindvinkel — hverken bevis for sikkerhed eller for påvist skade. Derfor skal 83% umålte stoffer aldrig præsenteres som 'rent vand'.",
+        "en": "Absence of measurements (n = 0) proves a monitoring blind spot — neither proof of safety nor proof of harm. Unmonitored chemicals must never be equated with 'clean water'.",
+        "es": "La ausencia de mediciones (n = 0) documenta un punto ciego de vigilancia, nunca prueba de inocuidad ni de daño. Lo que no se analiza nunca debe presentarse como «ausente»."
+      }
+    },
+    "ac_filter": {
+      "term": "AC-anlæg (Aktivt kul)",
+      "title": {
+        "da": "Aktivt kulfilter — selektiv og midlertidig barriere",
+        "en": "Activated carbon filter — selective & temporary barrier",
+        "es": "Filtro de carbón activado — barrera selectiva y temporal"
+      },
+      "scale": {
+        "da": "Kun 1 af 4 produktionsvandværker på Ærø (Marstal) har AC-anlæg (AquaSorb CS). Rise, Søby og Ærøskøbing (+ Bregninge) har kun sandfiltre.",
+        "en": "Only 1 of 4 production waterworks on Ærø (Marstal) has an AC plant (AquaSorb CS). Rise, Søby, and Ærøskøbing (+ Bregninge) have sand filters only.",
+        "es": "Solo 1 de 4 plantas productoras en Ærø (Marstal) tiene carbón activado (AquaSorb CS). Rise, Søby y Ærøskøbing (+ Bregninge) solo tienen filtros de arena."
+      },
+      "why": {
+        "da": "Aktivt kul destruerer ikke kemikalier — det opsamler dem i porer, som gradvist mættes. Bilag 13 (s. 12–15) viser, at DC/MDC fra Rise øger kulforbruget, DMS brød igennem (0,120 µg/L i 2025) med usikker holdbarhed over tid, NVOC 4,6 mg/L mætter porerne, og polære stoffer som TFA (0,57 µg/L) og R471811 (0,029 µg/L) passerer igennem.",
+        "en": "Activated carbon does not destroy molecules — it traps them in finite pores that gradually saturate. Bilag 13 (pp. 12–15) shows DC/MDC from Rise accelerates carbon consumption, DMS broke through (0.120 µg/L in 2025) with uncertain long-term durability, NVOC 4.6 mg/L fouls pores, and polar TFA (0.57 µg/L) & R471811 (0.029 µg/L) pass through.",
+        "es": "El carbón activado no destruye las moléculas: las atrapa en poros finitos que se saturan. Bilag 13 (pp. 12–15) muestra que DC/MDC de Rise aceleran el agotamiento, el DMS atravesó el filtro (0,120 µg/L en 2025) con durabilidad incierta, el NVOC 4,6 mg/L satura los poros y los polares TFA (0,57 µg/L) y R471811 (0,029 µg/L) pasan directo."
+      }
+    },
+    "blanding": {
+      "term": "Blanding / Fortynding",
+      "title": {
+        "da": "Blanding mellem boringer (fortyndingsillusionen)",
+        "en": "Borehole blending (the dilution illusion)",
+        "es": "Mezcla entre pozos (ilusión de dilución)"
+      },
+      "scale": {
+        "da": "Ærø Vand A/S skriver på aeroeforsyning.dk: 'vores vandværker overholder grænseværdierne. Netop i kraft af vandbehandling og blanding imellem boringerne.'",
+        "en": "Ærø Vand A/S states on aeroeforsyning.dk: 'our waterworks comply with limit values precisely through water treatment and blending between boreholes.'",
+        "es": "Ærø Vand A/S declara en aeroeforsyning.dk: «nuestros acueductos cumplen los límites precisamente mediante tratamiento y mezcla entre los pozos»."
+      },
+      "why": {
+        "da": "Når boringer med forskellige kemikalier blandes, falder hvert enkelt stof under 0,10 µg/L — men det samlede antal samtidige kemikalier i hanen stiger. På Rise (08.07.2026) måltes 6 syntetiske stoffer på én gang (samlet 0,804 µg/L) uden nogen lovmæssig blandingsgrænse (CRA).",
+        "en": "When boreholes carrying different chemicals are blended, each single chemical drops below 0.10 µg/L — yet the count of simultaneous chemicals at the tap increases. At Rise (2026-07-08), 6 synthetic residues appeared together (0.804 µg/L total) with zero regulatory mixture ceiling (CRA).",
+        "es": "Al mezclar pozos con distintos contaminantes, cada compuesto individual baja de 0,10 µg/L, pero aumenta el número de químicos simultáneos en el grifo. En Rise (08.07.2026) coincidieron 6 residuos sintéticos (0,804 µg/L total) sin ningún umbral regulatorio acumulativo (CRA)."
+      }
+    },
+    "nvoc": {
+      "term": "NVOC (4,6 ! mg/L)",
+      "title": {
+        "da": "NVOC — Ikke-flygtigt organisk kulstof",
+        "en": "NVOC — Non-Volatile Organic Carbon",
+        "es": "NVOC — Carbono Orgánico No Volátil"
+      },
+      "scale": {
+        "da": "Begge Eurofins-rapporter (08.07.2026, Afgang vandværk efter flush) viste 4,6 ! mg/L i både Marstal og Rise mod kravværdien 4,0 mg/L.",
+        "en": "Both Eurofins reports (2026-07-08, plant exit after flush) measured 4.6 ! mg/L at both Marstal and Rise vs. the 4.0 mg/L statutory criterion.",
+        "es": "Ambos reportes Eurofins (08.07.2026, salida de planta tras purga) midieron 4,6 ! mg/L tanto en Marstal como en Rise frente al criterio de 4,0 mg/L."
+      },
+      "why": {
+        "da": "Præcisering (Eurofins s. 7): Kravværdier ved afgang vandværk er vejledende, da det juridiske overholdelsespunkt under BEK 1272/2025 er forbrugerens hane (og prøven er et øjebliksbillede fra én dag). Teknisk er forhøjet NVOC en vigtig driftsadvarsel, fordi opløst organisk kulstof konkurrerer om porer i aktivt kul og fremmer bakterievækst i rørnettet.",
+        "en": "Legal precision (Eurofins p. 7): Limits at plant exit are indicative because binding compliance under BEK 1272/2025 is at the consumer tap (and this is a single-day post-flush snapshot). Technically, elevated NVOC is an operational warning because organic carbon fouls activated carbon pores and feeds pipe biofilm.",
+        "es": "Precisión legal (Eurofins p. 7): El criterio a salida de planta es orientativo porque el punto jurídico vinculante bajo BEK 1272/2025 es el grifo domiciliario (y corresponde a una muestra de un solo día). Técnicamente, el NVOC elevado es una alerta operativa clave porque satura los poros del carbón activado."
+      }
+    },
+    "eof": {
+      "term": "EOF (Ukendt fluor)",
+      "title": {
+        "da": "EOF — Ekstraherbart organisk fluor",
+        "en": "EOF — Extractable Organic Fluorine",
+        "es": "EOF — Flúor Orgánico Extraíble"
+      },
+      "scale": {
+        "da": "Hu & Grandjean (2019, DOI 10.1289/ehp4093) fandt, at 60–94% af organisk fluor i drikkevand ikke fanges af standard PFAS-paneler.",
+        "en": "Hu & Grandjean (2019, DOI 10.1289/ehp4093) found 60–94% of extractable organic fluorine in tap water is missed by targeted PFAS panels.",
+        "es": "Hu y Grandjean (2019, DOI 10.1289/ehp4093) hallaron que el 60–94 % del flúor orgánico extraíble en agua potable escapa a los paneles PFAS dirigidos."
+      },
+      "why": {
+        "da": "Ærøs vandværker måler kun 4 eller 22 udvalgte PFAS-stoffer + TFA; total EOF er n = 0 på øen.",
+        "en": "Ærø waterworks only test 4 or 22 targeted PFAS + TFA; total EOF is n = 0 on the island.",
+        "es": "Los acueductos de Ærø solo miden 4 o 22 PFAS concretos + TFA; el EOF total es n = 0 en la isla."
+      }
+    }
+  },
+  "external_blocks": [
+    {
+      "block_id": "B1_PFAS_GRANDJEAN",
+      "title_en": "PFAS Tightening (50x in Denmark) & Philippe Grandjean Investigations",
+      "title_da": "PFAS-skærpelse (50x i Danmark) & journalistik om Philippe Grandjean",
+      "title_es": "Endurecimiento PFAS (50x en Dinamarca) y periodismo sobre Philippe Grandjean"
+    },
+    {
+      "block_id": "B2_GEUS_RIGSREVISIONEN",
+      "title_en": "Denmark's Groundwater & Oversight Record (GEUS GRUMO & Rigsrevisionen)",
+      "title_da": "Danmarks grundvand & tilsyn (GEUS GRUMO & Rigsrevisionen)",
+      "title_es": "Agua subterránea y control estatal en Dinamarca (GEUS GRUMO y Rigsrevisionen)"
+    },
+    {
+      "block_id": "B3_TFA_PFAS_PESTICIDES_2025",
+      "title_en": "The 4,500x TFA Asymmetry & Denmark's 2025 Ban of 33 PFAS Pesticides",
+      "title_da": "TFA-asymmetrien på 4.500x & forbuddet mod 33 PFAS-pesticider i 2025",
+      "title_es": "La asimetría 4.500x del TFA y la prohibición danesa de 33 pesticidas PFAS (2025)"
+    },
+    {
+      "block_id": "B4_NITRATE_COLORECTAL",
+      "title_en": "Nitrate & Colorectal Cancer (50 mg/L Legal vs. 6 mg/L Health Proposal)",
+      "title_da": "Nitrat & tarmkræft (50 mg/l lovgrænse vs. 6 mg/l anbefaling)",
+      "title_es": "Nitrato y cáncer colorrectal (50 mg/L legal vs. 6 mg/L propuesto)"
+    },
+    {
+      "block_id": "B5_URANIUM_AND_MIXTURES",
+      "title_en": "Uranium (2 -> 10 ug/L) Treatment Limits & EU SPRINT Mixture Reality",
+      "title_da": "Uran (2 -> 10 ug/l), rensegrænser & EU SPRINT-cocktails",
+      "title_es": "Uranio (2 -> 10 ug/L), límites de filtración y cócteles EU SPRINT"
+    },
+    {
+      "block_id": "B6_GROUND_EXPERIENCE",
+      "title_en": "Ground Experience Peer-Reviewed Vault (Aparicio & Grandjean — 31 G_VERIFY-Passed Papers)",
+      "title_da": "Fagfællebedømt Felt- og Kohorteviden (Aparicio & Grandjean — 31 G_VERIFY-verificerede studier)",
+      "title_es": "Evidencia Empírica de Campo y Cohortes (Aparicio y Grandjean — 31 estudios verificados)"
+    },
+    {
+      "block_id": "B7_AERO_2026_AND_AIR",
+      "title_en": "Latest Ærø 2026 Waterworks Audits (Eurofins 08.07.2026 & Bilag 13) + External Air/Dust Benchmarks",
+      "title_da": "Seneste Ærø-analyser 2026 (Eurofins 08.07.2026 & Bilag 13) + Eksterne Luft/Støv-studier",
+      "title_es": "Últimos Reportes de Ærø 2026 (Eurofins 08.07.2026 y Bilag 13) + Estudios Externos de Aire y Polvo"
+    }
+  ],
+  "external_sources": [
+    {
+      "id": "D01",
+      "block_id": "B1_PFAS_GRANDJEAN",
+      "source_tier": "OFFICIAL_AGENCY",
+      "title": "Risk to human health related to the presence of perfluoroalkyl substances in food",
+      "publisher_or_venue": "EFSA Journal (EFSA CONTAM Panel)",
+      "published_date": "2020-09-17",
+      "doi": "10.2903/j.efsa.2020.6223",
+      "canonical_url": "https://doi.org/10.2903/j.efsa.2020.6223",
+      "verification_status": "CROSSREF_200_DOI_VERIFIED",
+      "verification_note": "Crossref HTTP 200 (2020, EFSA Journal).",
+      "verified_key_finding": "Established the group Tolerable Weekly Intake (TWI) of 4.4 ng/kg bw/week for PFAS-4 (PFOA, PFOS, PFNA, PFHxS) based on reduced infant vaccine antibody response — the direct scientific basis for Denmark cutting its drinking-water criterion 50x in 2021 (100 ng/L PFAS-12 -> 2.0 ng/L PFAS-4).",
+      "aero_connection": "Directly governs Denmark's 2.0 ng/L PFAS-4 limit cited in Bilag 13 (p. 7), which raw borehole G9 (178.202) exceeded at 6.1 ng/L in 2022 before pumping throttling lowered Marstal finished rentvand to 0.79 ng/L (Jul 2025) and 0.072 ng/L (2026).",
+      "anti_exaggeration_guardrail": "Distinguish EFSA's health-based toxicology TWI from the 1980 precautionary 0.1 ug/L pesticide rule; do not claim Marstal's 2026 finished rentvand currently exceeds 2.0 ng/L PFAS-4."
+    },
+    {
+      "id": "D02",
+      "block_id": "B1_PFAS_GRANDJEAN",
+      "source_tier": "PEER_REVIEWED_STUDY",
+      "title": "Benchmark dose calculations for PFAS exposure based on two data sets on vaccine antibody responses",
+      "publisher_or_venue": "Environmental Health (Budtz-Jorgensen & Grandjean)",
+      "published_date": "2023",
+      "doi": "10.1186/s12940-023-00985-w",
+      "canonical_url": "https://doi.org/10.1186/s12940-023-00985-w",
+      "verification_status": "CROSSREF_200_DOI_VERIFIED",
+      "verification_note": "Crossref HTTP 200 (2023, Environmental Health). Also verified in Dagaz ground-experience corpus.",
+      "verified_key_finding": "Demonstrates serum PFAS immunotoxicity BMDLs around ~0.63-1.5 ng/mL and documents why EFSA's 2020 calculation underestimated immunotoxic potency by roughly an order of magnitude (~10x).",
+      "aero_connection": "Establishes the biological benchmark (M2 mechanism) and analytical requirement (serum LOQ <= 0.1 ng/mL) for Dagaz Phase 2/3; does not claim Faroese exposure levels exist on Aero.",
+      "anti_exaggeration_guardrail": "Strictly separate biological dose-response benchmarks (M2) from Aero local exposure, where human serum n = 0."
+    },
+    {
+      "id": "D03",
+      "block_id": "B1_PFAS_GRANDJEAN",
+      "source_tier": "PEER_REVIEWED_STUDY",
+      "title": "Consideration of pathways for immunotoxicity of per- and polyfluoroalkyl substances",
+      "publisher_or_venue": "Environmental Health (Grandjean et al.)",
+      "published_date": "2023",
+      "doi": "10.1186/s12940-022-00958-5",
+      "canonical_url": "https://doi.org/10.1186/s12940-022-00958-5",
+      "verification_status": "CROSSREF_200_DOI_VERIFIED",
+      "verification_note": "Crossref HTTP 200 (2023, Environmental Health).",
+      "verified_key_finding": "Reviews mechanistic and epidemiological evidence for PFAS-induced immune suppression across early-life and adult windows.",
+      "aero_connection": "Supports evaluating chronic infant/early-life drinking-water exposure pathways on Aero rather than adult-only single-compound thresholds.",
+      "anti_exaggeration_guardrail": "Frame as mechanistic and population-level immunotoxicity evidence, not individual clinical diagnosis."
+    },
+    {
+      "id": "D04",
+      "block_id": "B1_PFAS_GRANDJEAN",
+      "source_tier": "PEER_REVIEWED_STUDY",
+      "title": "Tap Water Contributions to Plasma Concentrations of Poly- and Perfluoroalkyl Substances (PFAS) in a U.S. Prospective Cohort",
+      "publisher_or_venue": "Environmental Health Perspectives (Hu, Grandjean et al.)",
+      "published_date": "2019",
+      "doi": "10.1289/ehp4093",
+      "canonical_url": "https://doi.org/10.1289/ehp4093",
+      "verification_status": "CROSSREF_200_DOI_VERIFIED",
+      "verification_note": "Crossref HTTP 200 (2019, Environmental Health Perspectives).",
+      "verified_key_finding": "Found that 60-94% of total Extractable Organic Fluorine (EOF) in sampled tap water was unidentified by targeted PFAS assays, while modeled median tap-water contributions to human plasma reached 12% (PFOA), 13% (PFNA), and 34% (PFHxS).",
+      "aero_connection": "Directly motivates Dagaz Phase 2 EOF/TOP testing across Aero's 4 municipal waterworks, since Bilag 13 only tests targeted PFAS-4/PFAS-22 (EOF n = 0 on Aero).",
+      "anti_exaggeration_guardrail": "Do not port US tap-water concentrations onto Aero (X0 rule); port only the analytical blind-spot hypothesis (M1/M2)."
+    },
+    {
+      "id": "D05",
+      "block_id": "B1_PFAS_GRANDJEAN",
+      "source_tier": "OFFICIAL_AGENCY",
+      "title": "Researchers criticize exposure limits for PFAS (Forskere med kritik af EU-grænseværdier for PFAS)",
+      "publisher_or_venue": "Syddansk Universitet (SDU)",
+      "published_date": "2023",
+      "doi": null,
+      "canonical_url": "https://www.sdu.dk/en/nyheder/forskere-med-kritik-af-eu-graensevaerdier-for-pfas",
+      "canonical_url_da": "https://www.sdu.dk/da/nyheder/forskere-med-kritik-af-eu-graensevaerdier-for-pfas",
+      "verification_status": "HTTP_200_LIVE_VERIFIED",
+      "verification_note": "Both EN and DA URLs returned HTTP 200 with matching live titles.",
+      "verified_key_finding": "University of Southern Denmark official release documenting Philippe Grandjean and Esben Budtz-Jorgensen's critique that official EU PFAS exposure limits remain ~10x too lenient.",
+      "aero_connection": "Directly answers skeptics asking whether questioning Danish/EU statutory PFAS limits is fringe — this critique comes from Denmark's own Region Syddanmark university (SDU).",
+      "anti_exaggeration_guardrail": "Note that Denmark's 2 ng/L PFAS-4 standard is already stricter than EU's 100 ng/L PFAS-20, while Grandjean's critique targets EFSA's underlying 4.4 ng/kg/wk TWI."
+    },
+    {
+      "id": "D06",
+      "block_id": "B1_PFAS_GRANDJEAN",
+      "source_tier": "INVESTIGATIVE_JOURNALISM",
+      "title": "The Forever Pollution Project & The Forever Lobbying Project (Map + Expert Group incl. Philippe Grandjean)",
+      "publisher_or_venue": "Forever Pollution Project (Le Monde, DR, Politiken, The Guardian, The Intercept & European partners)",
+      "published_date": "2023-2025",
+      "doi": null,
+      "canonical_url": "https://foreverpollution.eu/",
+      "secondary_urls": [
+        "https://foreverpollution.eu/map/",
+        "https://foreverpollution.eu/lobbying/the-expert-group/",
+        "https://pulitzercenter.org/stories/forever-lobbying-project-exposes-real-cost-pfas-pollution-environment-science-and-politics"
+      ],
+      "verification_status": "HTTP_200_LIVE_VERIFIED",
+      "verification_note": "All 4 URLs (foreverpollution.eu, /map/, /lobbying/the-expert-group/, pulitzercenter.org) returned HTTP 200 with verified live titles.",
+      "verified_key_finding": "Cross-border expert-reviewed journalism (with Philippe Grandjean on the scientific expert group) mapping tens of thousands of European PFAS sites and estimating ~EUR 100 billion/year (EUR 2 trillion over 20 years) in ongoing European remediation costs if emissions continue.",
+      "aero_connection": "Places Aero's PFAS/TFA groundwater audit inside mainstream European investigative reporting supported by DR, Politiken, and Le Monde.",
+      "anti_exaggeration_guardrail": "European site-map totals represent pan-European industrial/firefighting contamination, not Aero-specific measurements."
+    },
+    {
+      "id": "D07",
+      "block_id": "B1_PFAS_GRANDJEAN",
+      "source_tier": "INVESTIGATIVE_JOURNALISM",
+      "title": "Chemicals found in everyday products could hinder Covid-19 vaccine",
+      "publisher_or_venue": "The Guardian (featuring Philippe Grandjean)",
+      "published_date": "2020-11-17",
+      "doi": null,
+      "canonical_url": "https://www.theguardian.com/world/2020/nov/17/chemicals-found-in-everyday-products-could-hinder-covid-19-vaccine",
+      "verification_status": "CANONICAL_WAF_GUARDED",
+      "verification_note": "Exact canonical URL resolved via live Google Search redirect; The Guardian returns HTTP 403 to scripted bots (open in standard browser to confirm).",
+      "verified_key_finding": "International media coverage of Philippe Grandjean's research linking PFAS exposure to impaired human vaccine antibody response.",
+      "aero_connection": "Demonstrates longstanding mainstream journalistic attention to Grandjean's immunotoxicity endpoints.",
+      "anti_exaggeration_guardrail": "Keep clearly labelled as international journalism summarizing peer-reviewed cohort studies."
+    },
+    {
+      "id": "D08",
+      "block_id": "B2_GEUS_RIGSREVISIONEN",
+      "source_tier": "OFFICIAL_AGENCY",
+      "title": "Beretning om kontrol med pesticider (Report on Control of Pesticides)",
+      "publisher_or_venue": "Rigsrevisionen (National Audit Office of Denmark)",
+      "published_date": "2026-09-07",
+      "doi": null,
+      "canonical_url": "https://www.rigsrevisionen.dk/nyheder/2026/sep/beretning_pesticider",
+      "verification_status": "HTTP_200_LIVE_VERIFIED",
+      "verification_note": "HTTP 200 live verified: 'Beretning om kontrol med pesticider | Rigsrevisionen'.",
+      "verified_key_finding": "Denmark's State Auditors and Statsrevisorerne concluded that the Ministry of Environment's control over pesticide use is 'severely unsatisfactory' (staerkt utilfredsstillende), relying almost exclusively on unchecked agricultural self-reports (SJI) with thousands of tonnes of purchased glyphosate historically unreported as applied.",
+      "aero_connection": "Provides direct institutional validation of Dagaz 3.3's audit of Aero's SJI spray-journal anomalies (sji_anomaly_ledger.csv).",
+      "anti_exaggeration_guardrail": "Report critiques national oversight systems; do not claim illegal spraying by individual named Aero farmers."
+    },
+    {
+      "id": "D09",
+      "block_id": "B2_GEUS_RIGSREVISIONEN",
+      "source_tier": "OFFICIAL_AGENCY",
+      "title": "Beretning om sikring af grundvandet mod pesticider (Beretning nr. 7/2019)",
+      "publisher_or_venue": "Rigsrevisionen (National Audit Office of Denmark)",
+      "published_date": "2019-12",
+      "doi": null,
+      "canonical_url": "https://www.rigsrevisionen.dk/revisionssager-arkiv/2019/dec/beretning-om-sikring-af-grundvandet-mod-pesticider",
+      "verification_status": "HTTP_200_LIVE_VERIFIED",
+      "verification_note": "HTTP 200 live verified: 'Beretning om sikring af grundvandet mod pesticider | Rigsrevisionen'.",
+      "verified_key_finding": "Found Danish groundwater protection monitoring and pesticide dispensation practices deficient and criticized uncertainty over timely intervention before threshold exceedances.",
+      "aero_connection": "Documents multi-year continuity of national regulatory oversight gaps preceding Dagaz 3.3.",
+      "anti_exaggeration_guardrail": "Historical 2019 baseline (followed up through 2024 and superseded/reinforced by the September 2026 report D08)."
+    },
+    {
+      "id": "D10",
+      "block_id": "B2_GEUS_RIGSREVISIONEN",
+      "source_tier": "OFFICIAL_AGENCY",
+      "title": "Grundvandets tilstand og udvikling 1989-2024 (GRUMO National Groundwater Monitoring)",
+      "publisher_or_venue": "GEUS (Geological Survey of Denmark and Greenland)",
+      "published_date": "2025-12",
+      "doi": null,
+      "canonical_url": "https://www.geus.dk/om-geus/nyheder/nyhedsarkiv/2025/dec/grundvandets-tilstand-og-udvikling-1989-2024",
+      "verification_status": "HTTP_200_LIVE_VERIFIED",
+      "verification_note": "HTTP 200 live verified: 'Grundvandets tilstand og udvikling 1989-2024'.",
+      "verified_key_finding": "Official GEUS groundwater status showing pesticide residues in >55% of tested drinking-water boreholes nationwide (~55.7% in 2024, ~55.2% in 2025; ~14% exceeding legal limits; up to ~80% in shallow 0-20 m aquifers) and growing reliance on blending/dilution (fortynding).",
+      "aero_connection": "Mirrors Aero's documented borehole contamination (BAM, DC, MDC, DMS, R471811) and raw-water blending between Rise and Marstal in Bilag 13.",
+      "anti_exaggeration_guardrail": "MANDATORY CAVEAT: GEUS notes partial sampling bias because waterworks re-test previously contaminated boreholes more frequently; ~55% detection != ~55% non-compliant tap water."
+    },
+    {
+      "id": "D11",
+      "block_id": "B2_GEUS_RIGSREVISIONEN",
+      "source_tier": "OFFICIAL_AGENCY",
+      "title": "Ny rapport: Sadan forstar vi pesticidstoffer i grundvand i Danmark (GEUS Rapport 2025/27)",
+      "publisher_or_venue": "GEUS (for SGAV)",
+      "published_date": "2025-12",
+      "doi": null,
+      "canonical_url": "https://www.geus.dk/om-geus/nyheder/nyhedsarkiv/2025/dec/ny-rapport-saadan-forstaar-vi-pesticidstoffer-i-grundvand-i-danmark",
+      "verification_status": "HTTP_200_LIVE_VERIFIED",
+      "verification_note": "HTTP 200 live verified.",
+      "verified_key_finding": "Revises Denmark's conceptual hydrogeological understanding of how pesticide metabolites reach and persist in Danish groundwater aquifers.",
+      "aero_connection": "Contextualizes Aero's 10-30 year groundwater lag and why legacy 1996-2007 metabolites dominate today's detections while modern actives remain in transit.",
+      "anti_exaggeration_guardrail": "Hydrogeological transferability to Aero's fractured glacial till requires local calibration (M3 rule)."
+    },
+    {
+      "id": "D12",
+      "block_id": "B3_TFA_PFAS_PESTICIDES_2025",
+      "source_tier": "OFFICIAL_AGENCY",
+      "title": "GEUS Rapport 2024/4 — Diffus grundvandsforurening med TFA (Trifluoroacetic acid)",
+      "publisher_or_venue": "GEUS (Open-Access Official PDF)",
+      "published_date": "2024",
+      "doi": null,
+      "canonical_url": "https://data.geus.dk/pure-pdf/GEUS-R_2024-4_web.pdf",
+      "verification_status": "HTTP_200_LIVE_VERIFIED",
+      "verification_note": "HTTP 200 live verified (application/pdf).",
+      "verified_key_finding": "Documents widespread diffuse TFA contamination across Danish groundwater (previously detected in ~89% of tested GRUMO intakes in 2020 screening) from both atmospheric F-gases and fluorinated agricultural pesticides.",
+      "aero_connection": "Explains why Marstal's finished rentvand already measures 0.5-0.7 ug/L TFA post-AC filtration (Bilag 13 p. 6), 5-7x above the classic 0.1 ug/L pesticide metabolite limit but below Denmark's 2022 9.0 ug/L TFA limit.",
+      "anti_exaggeration_guardrail": "Explicitly acknowledge dual TFA sources (F-gases/refrigerants + PFAS pesticides) and note that 0.5-0.7 ug/L complies with Denmark's current 9.0 ug/L limit."
+    },
+    {
+      "id": "D13",
+      "block_id": "B3_TFA_PFAS_PESTICIDES_2025",
+      "source_tier": "OFFICIAL_AGENCY",
+      "title": "TriFluPest — Trifluoreddikesyre (TFA) fra pesticider (ISBN 978-87-7038-688-3)",
+      "publisher_or_venue": "Miljostyrelsen / GEUS (Official Publication PDF)",
+      "published_date": "2024-12",
+      "doi": null,
+      "canonical_url": "https://www2.mst.dk/Udgiv/publikationer/2024/12/978-87-7038-688-3.pdf",
+      "verification_status": "CANONICAL_WAF_GUARDED",
+      "verification_note": "Exact canonical PDF URL resolved via live Google Search redirect; mst.dk WAF resets automated non-browser clients (verify in standard browser).",
+      "verified_key_finding": "Proved in laboratory soil studies that all 7 tested C-CF3 fluorinated pesticide actives (trifluralin, fluazifop-P-butyl, fluazinam, tau-fluvalinat, diflufenican, fluopyram, mefentrifluconazol) degrade into persistent TFA.",
+      "aero_connection": "Directly links to Aero SJI spray journals: 5 of the 6 subsequently banned actives were applied on Aero.",
+      "anti_exaggeration_guardrail": "Soil-to-TFA conversion rates vary significantly by active substance and soil type."
+    },
+    {
+      "id": "D14",
+      "block_id": "B3_TFA_PFAS_PESTICIDES_2025",
+      "source_tier": "OFFICIAL_AGENCY",
+      "title": "Miljostyrelsen forbyder 23 pesticidmidler (Jul 2025) & flere pesticidmidler (Sep 2025) — 33 PFAS pesticides withdrawn",
+      "publisher_or_venue": "Miljostyrelsen (Danish EPA)",
+      "published_date": "2025-07 / 2025-09",
+      "doi": null,
+      "canonical_url": "https://mst.dk/nyheder/2025/juli/miljoestyrelsen-forbyder-23-pesticidmidler",
+      "secondary_urls": [
+        "https://mst.dk/nyheder/2025/september/miljoestyrelsen-forbyder-flere-pesticidmidler-for-at-beskytte-grundvandet"
+      ],
+      "verification_status": "CANONICAL_WAF_GUARDED",
+      "verification_note": "Exact canonical URLs resolved via live Google Search redirects; mst.dk WAF drops non-browser TLS clients (verify in standard browser).",
+      "verified_key_finding": "Denmark withdrew 33 commercial PFAS-pesticide products across 6 active substances (fluopyram, diflufenican, fluazinam, mefentrifluconazol, tau-fluvalinat, flonicamid) in July & September 2025 to protect groundwater from TFA leaching.",
+      "aero_connection": "Deterministic check in Dagaz sji_302_products_verified_ai.csv: 5 of those 6 exact banned actives (13 commercial products, >= 2,560.18 kg active mass across 68,380.85 ha-applications, incl. DFF, Propulse SE 250, Balaya, Mateno Duo, Mavrik, Teppeki) were sprayed on Aero with n = 0 assays in Aero's 492 GEUS boreholes.",
+      "anti_exaggeration_guardrail": "n = 0 borehole assays is a structural monitoring blind spot, NOT proof of current groundwater exceedance for those parent compounds."
+    },
+    {
+      "id": "D15",
+      "block_id": "B4_NITRATE_COLORECTAL",
+      "source_tier": "PEER_REVIEWED_STUDY",
+      "title": "Nitrate in drinking water and colorectal cancer risk: A nationwide population-based cohort study",
+      "publisher_or_venue": "International Journal of Cancer (Schullehner, Hansen, Thygesen, Pedersen, Sigsgaard — AU/GEUS)",
+      "published_date": "2018",
+      "doi": "10.1002/ijc.31306",
+      "canonical_url": "https://doi.org/10.1002/ijc.31306",
+      "verification_status": "CROSSREF_200_DOI_VERIFIED",
+      "verification_note": "Crossref HTTP 200 (2018, International Journal of Cancer).",
+      "verified_key_finding": "Nationwide cohort of 2.7 million Danes linking drinking-water nitrate concentrations above ~4 mg/L (and ~15% relative risk elevation above ~9 mg/L) to colorectal cancer — far below the 50 mg/L legal limit originally set for acute infant methemoglobinemia.",
+      "aero_connection": "Marstal finished rentvand historically ran 8-12 mg/L (7.2 mg/L in July 2026) per Bilag 13 p. 4 & p. 16, directly inside the exposure zone debated for a 6 mg/L limit.",
+      "anti_exaggeration_guardrail": "Population-level probabilistic relative risk (~15% RR above ~9 mg/L), NOT acute individual poisoning."
+    },
+    {
+      "id": "D16",
+      "block_id": "B4_NITRATE_COLORECTAL",
+      "source_tier": "OFFICIAL_AGENCY",
+      "title": "Miljoministeren igangsaetter indsats efter ekspertvurdering af graensevaerdien for nitrat i drikkevandet",
+      "publisher_or_venue": "Miljoministeriet (Danish Ministry of Environment)",
+      "published_date": "2025-12",
+      "doi": null,
+      "canonical_url": "https://mim.dk/nyheder/pressemeddelelser/2025/december/miljoeministeren-igangsaetter-indsats-efter-ekspertvurdering-af-graensevaerdien-for-nitrat-i-drikkevandet",
+      "verification_status": "CANONICAL_WAF_GUARDED",
+      "verification_note": "Exact canonical URL resolved via live Google Search redirect; mim.dk WAF drops non-browser TLS clients (verify in standard browser).",
+      "verified_key_finding": "Official ministerial press release following expert evaluation recommending lowering Denmark's nitrate drinking-water standard toward 6 mg/L (8.3x stricter than 50 mg/L) and commissioning DTU impact assessments.",
+      "aero_connection": "Directly referenced in Aero Vand's Bilag 13 (p. 16) as the driver behind Marstal's 2026 nitrate-optimized pumping plan (targeting 4.5 mg/L annual average).",
+      "anti_exaggeration_guardrail": "Note that the 6 mg/L limit is under policy/expert evaluation, not yet enacted law (statutory limit remains 50 mg/L)."
+    },
+    {
+      "id": "D17",
+      "block_id": "B4_NITRATE_COLORECTAL",
+      "source_tier": "INVESTIGATIVE_JOURNALISM",
+      "title": "Ny forskning: Vi kan spare menneskeliv og milliarder med mindre nitrat i drikkevandet",
+      "publisher_or_venue": "DR (Danish Broadcasting Corporation)",
+      "published_date": "2024-2025",
+      "doi": null,
+      "canonical_url": "https://www.dr.dk/nyheder/indland/ny-forskning-vi-kan-spare-menneskeliv-og-milliarder-med-mindre-nitrat-i-drikkevandet",
+      "verification_status": "HTTP_200_LIVE_VERIFIED",
+      "verification_note": "HTTP 200 live verified; also cited directly as Reference /4/ & /11/ in Aero Vand's own Bilag 13 (p. 24).",
+      "verified_key_finding": "National public-broadcaster report on KU/AU/GEUS socioeconomic health research showing lower drinking-water nitrate saves lives and billions of DKK in healthcare costs.",
+      "aero_connection": "Cited by Aero Vand's own consultant in Bilag 13 (p. 4 & p. 24), proving this exact debate is mainstream Danish water engineering — not activist exaggeration.",
+      "anti_exaggeration_guardrail": "Pair with D18 (Kraeftens Bekaempelse) so readers understand population risk vs. no individual panic."
+    },
+    {
+      "id": "D18",
+      "block_id": "B4_NITRATE_COLORECTAL",
+      "source_tier": "OFFICIAL_AGENCY",
+      "title": "Nitrat i drikkevand kobles til risiko for mavekraeft (Calibration: No Individual Panic, Strong Policy Need)",
+      "publisher_or_venue": "Kraeftens Bekaempelse (Danish Cancer Society)",
+      "published_date": "2026",
+      "doi": null,
+      "canonical_url": "https://www.cancer.dk/nyheder-og-fortaellinger/2026/nitrat-og-mavekraeft/",
+      "verification_status": "HTTP_200_LIVE_VERIFIED",
+      "verification_note": "HTTP 200 live verified: 'Nitrat i drikkevand kobles til risiko for mavekraeft'.",
+      "verified_key_finding": "Documents emerging epidemiological links between drinking-water nitrate and gastrointestinal cancers while advising citizens not to panic over ordinary tap water today, emphasizing structural policy and groundwater protection.",
+      "aero_connection": "Sets the exact sober public-health tone for Foreningen Mannaz's portal.",
+      "anti_exaggeration_guardrail": "Essential anti-alarmism anchor."
+    },
+    {
+      "id": "D19",
+      "block_id": "B5_URANIUM_AND_MIXTURES",
+      "source_tier": "OFFICIAL_AGENCY",
+      "title": "Drikkevandsbekendtgorelsen BEK nr. 940 (22/07/2024) & Uranium Reversal 2.0 -> 10.0 ug/L (Oct 2024)",
+      "publisher_or_venue": "Retsinformation / Miljostyrelsen / Folketinget (MOF Bilag 32)",
+      "published_date": "2024-07 / 2024-10",
+      "doi": null,
+      "canonical_url": "https://www.retsinformation.dk/eli/lta/2024/940",
+      "secondary_urls": [
+        "https://mst.dk/nyheder/2024/oktober/kvalitetskravet-for-uran-i-drikkevand-aendres",
+        "https://www.ft.dk/samling/20241/almdel/MOF/bilag/32/2919733/index.htm"
+      ],
+      "verification_status": "HTTP_200_LIVE_VERIFIED",
+      "verification_note": "retsinformation.dk HTTP 200 live verified; mst.dk & ft.dk canonical URLs resolved via live Google Search redirects (WAF-guarded against bots).",
+      "verified_key_finding": "Denmark introduced mandatory uranium testing at 2.0 ug/L in July 2024 (older DTU Food estimate). After widespread waterworks exceedances (incl. Aero, where uranium passes untreated per Bilag 13 p. 22), Denmark raised the limit 5x to 10.0 ug/L in Oct 2024, aligning with Germany (10 ug/L) and remaining below WHO/EU DWD (30 ug/L) and Styrelsen for Patientsikkerhed's <= 20 ug/L assessment.",
+      "aero_connection": "Bilag 13 (pp. 4, 21-22) documents Marstal hitting 2.0-2.4 ug/L rentvand (and Thorup 1 at 11 ug/L raw) and explicitly notes Aero waterworks had trouble complying with 2.0 ug/L.",
+      "anti_exaggeration_guardrail": "HARD RULE: NEVER call 10 ug/L 'above the safe limit' — WHO/EU is 30 ug/L and Styrelsen for Patientsikkerhed assessed <= 20 ug/L as no major health hazard. Present strictly as a case study of precautionary limit vs. physical waterworks treatment constraints."
+    },
+    {
+      "id": "D20",
+      "block_id": "B5_URANIUM_AND_MIXTURES",
+      "source_tier": "OFFICIAL_AGENCY",
+      "title": "Update of the risk assessment of inorganic arsenic in food",
+      "publisher_or_venue": "EFSA Journal (EFSA CONTAM Panel)",
+      "published_date": "2024",
+      "doi": "10.2903/j.efsa.2024.8488",
+      "canonical_url": "https://doi.org/10.2903/j.efsa.2024.8488",
+      "verification_status": "CROSSREF_200_DOI_VERIFIED",
+      "verification_note": "Crossref HTTP 200 (2024, EFSA Journal).",
+      "verified_key_finding": "Lowered the inorganic arsenic BMDL05 to 0.06 ug/kg bw/day, tightening Margin of Exposure (MOE) assessments for drinking water and food.",
+      "aero_connection": "Underlies Dagaz 3.3's finished-water infant MOE < 1 findings at Rise (0.71), Soby (0.87), and Aeroskobing (0.91) in dagaz_dual_toxicology_summary.csv, while Bilag 2.1 shows raw Thorup 2 arsenic at 46 ug/L.",
+      "anti_exaggeration_guardrail": "Explain clearly that MOE < 1 reflects a tightened precautionary carcinogenic risk benchmark even when water meets Denmark's 5 ug/L legal limit."
+    },
+    {
+      "id": "D21",
+      "block_id": "B5_URANIUM_AND_MIXTURES",
+      "source_tier": "PEER_REVIEWED_STUDY",
+      "title": "Occurrence of pesticide residues in indoor dust of farmworker households across Europe and Argentina (EU SPRINT)",
+      "publisher_or_venue": "Science of The Total Environment (Aparicio / EU SPRINT Consortium)",
+      "published_date": "2023",
+      "doi": "10.1016/j.scitotenv.2023.167797",
+      "canonical_url": "https://doi.org/10.1016/j.scitotenv.2023.167797",
+      "verification_status": "CROSSREF_200_DOI_VERIFIED",
+      "verification_note": "Crossref HTTP 200 (2023, Science of The Total Environment).",
+      "verified_key_finding": "Detected pesticides in 100% of 128 rural/farmworker household dust samples across Europe and Argentina (25-121 residues/sample, median 75; 42% highly hazardous; conventional farms 3x higher median load than organic).",
+      "aero_connection": "Demonstrates why evaluating Aero drinking water in isolation ignores indoor dust and spray-drift mixtures (Aero indoor dust n = 0; M1 protocol ready for Phase 2).",
+      "anti_exaggeration_guardrail": "Sampled households were farmworker/rural households across 10 countries, NOT random Aero homes (X0 rule)."
+    },
+    {
+      "id": "D22",
+      "block_id": "B5_URANIUM_AND_MIXTURES",
+      "source_tier": "PEER_REVIEWED_STUDY",
+      "title": "Large scale biomonitoring of glyphosate and AMPA by analysis of human feces and urine (EU SPRINT)",
+      "publisher_or_venue": "Environment International (Aparicio / EU SPRINT Consortium)",
+      "published_date": "2026",
+      "doi": "10.1016/j.envint.2025.110021",
+      "canonical_url": "https://doi.org/10.1016/j.envint.2025.110021",
+      "verification_status": "CROSSREF_200_DOI_VERIFIED",
+      "verification_note": "Crossref HTTP 200 (2026, Environment International).",
+      "verified_key_finding": "Detected glyphosate in 71% of European human fecal samples — twice the frequency of paired urine (35%) — showing urine-only biomonitoring systematically undercounts exposure.",
+      "aero_connection": "Supports Dagaz's total-exposure methodology (M1/M2); Aero human biomonitoring remains n = 0 (strictly university IRB Tier 3).",
+      "anti_exaggeration_guardrail": "Do not extrapolate European/Argentine cohort prevalence directly to Aero residents without local testing."
+    },
+    {
+      "id": "D23",
+      "block_id": "B5_URANIUM_AND_MIXTURES",
+      "source_tier": "INVESTIGATIVE_JOURNALISM",
+      "title": "'Toxic cocktail': study finds almost 200 pesticides in European homes",
+      "publisher_or_venue": "The Guardian (reporting EU SPRINT Horizon 2020 study)",
+      "published_date": "2025-04-11",
+      "doi": null,
+      "canonical_url": "https://www.theguardian.com/environment/2025/apr/11/toxic-cocktail-pesticides-europe-homes-dust-cancer",
+      "secondary_urls": [
+        "https://sprint-h2020.eu/"
+      ],
+      "verification_status": "CANONICAL_WAF_GUARDED",
+      "verification_note": "sprint-h2020.eu HTTP 200 live verified; The Guardian exact canonical URL resolved via live Google Search redirect (403 to scripted bots; verify in standard browser).",
+      "verified_key_finding": "Major European media coverage of EU SPRINT's detection of 197 pesticides in European rural home dust (25-121 per home), emphasizing the regulatory gap around cumulative 'toxic cocktails'.",
+      "aero_connection": "Provides accessible public-facing context for Dagaz's mixture and total-exposure framing.",
+      "anti_exaggeration_guardrail": "Always clarify that the study covered rural/farmworker households across 10 European countries."
+    },
+    {
+      "id": "D24",
+      "block_id": "B5_URANIUM_AND_MIXTURES",
+      "source_tier": "PEER_REVIEWED_STUDY",
+      "title": "Deep aquifer vulnerability & single-substance vs. sum-of-pesticides compliance failure",
+      "publisher_or_venue": "Journal of Hydrology (2024) & SN Applied Sciences (2020) — Aparicio et al.",
+      "published_date": "2020 / 2024",
+      "doi": "10.1016/j.jhydrol.2024.131989",
+      "secondary_dois": [
+        "10.1007/s42452-020-2513-x"
+      ],
+      "canonical_url": "https://doi.org/10.1016/j.jhydrol.2024.131989",
+      "verification_status": "CROSSREF_200_DOI_VERIFIED",
+      "verification_note": "Both DOIs verified HTTP 200 on Crossref (2024 J. Hydrology & 2020 SN Applied Sciences).",
+      "verified_key_finding": "2024: Synthetic pesticides found in 100% of sampled >100 m deep semi-confined wells despite ancient radiocarbon ages (preferential bypass). 2020: 73% of drinking-water samples exceeded the 0.5 ug/L sum limit while only 7.4% exceeded individual 0.1 ug/L limits.",
+      "aero_connection": "Analogous mechanism warning (M3): deep screens and single-substance compliance checks do not guarantee mixture safety; requires local validation on Aero's fractured glacial till.",
+      "anti_exaggeration_guardrail": "Argentine Pampean/Cordoba loess geology != Aero glacial till (M3 analog only, never X0 concentration porting)."
+    },
+    {
+      "id": "GE01",
+      "block_id": "B6_GROUND_EXPERIENCE",
+      "source_tier": "PEER_REVIEWED_STUDY",
+      "title": "Effects of commonly used pesticides and their mixtures on the upper airway epithelium",
+      "publisher_or_venue": "Environment International (Aparicio et al., 2026 · Gold OA · G_VERIFY PASS)",
+      "published_date": "2026",
+      "doi": "10.1016/j.envint.2026.110524",
+      "canonical_url": "https://doi.org/10.1016/j.envint.2026.110524",
+      "verification_status": "G_VERIFY_AND_DOI_VERIFIED",
+      "verified_key_finding": "In proximal airway epithelial organoids, 8 of 11 tested compounds (incl. pendimethalin, glyphosate, cyprodinil, and co-formulant synergist piperonyl butoxide) reduced cell viability, and ALL tested mixtures caused stronger viability loss than single compounds.",
+      "aero_connection": "Mechanistic biological proof (M2) that regulatory single-compound testing misses real-world inhalation mixture toxicity — directly relevant where Ærø sprays 180 t with n = 0 air monitoring.",
+      "anti_exaggeration_guardrail": "Biological mechanism (M2, porcine airway organoids at 3.3x ADI); does not claim measured airway exposure levels on Ærø."
+    },
+    {
+      "id": "GE02",
+      "block_id": "B6_GROUND_EXPERIENCE",
+      "source_tier": "PEER_REVIEWED_STUDY",
+      "title": "Large scale biomonitoring of glyphosate and AMPA by analysis of human and animal feces",
+      "publisher_or_venue": "Environment International (Aparicio / EU SPRINT, 2025 · Gold OA · G_VERIFY PASS)",
+      "published_date": "2025",
+      "doi": "10.1016/j.envint.2025.110021",
+      "canonical_url": "https://doi.org/10.1016/j.envint.2025.110021",
+      "verification_status": "G_VERIFY_AND_DOI_VERIFIED",
+      "verified_key_finding": "Detected glyphosate in 71% of European human feces (median 17.6 µg/kg) — twice as frequently as in paired urine samples (35%) — proving urine-only panels systematically undercount oral/gut pesticide exposure.",
+      "aero_connection": "Directly informs biomonitoring design (M1/M2) for glyphosate (#2 sprayed active on Ærø: 12,830 kg across 24,986 ha, n = 0 human biomonitoring).",
+      "anti_exaggeration_guardrail": "European SPRINT reference (M2); human biomonitoring on Ærø remains n = 0."
+    },
+    {
+      "id": "GE03",
+      "block_id": "B6_GROUND_EXPERIENCE",
+      "source_tier": "PEER_REVIEWED_STUDY",
+      "title": "Pesticide contamination in indoor home dust: A pilot study of non-occupational exposure",
+      "publisher_or_venue": "Environmental Pollution (Aparicio et al., 2025 · Hybrid OA · G_VERIFY PASS)",
+      "published_date": "2025",
+      "doi": "10.1016/j.envpol.2025.126208",
+      "canonical_url": "https://doi.org/10.1016/j.envpol.2025.126208",
+      "verification_status": "G_VERIFY_AND_DOI_VERIFIED",
+      "verified_key_finding": "Non-occupational indoor home dust contained 41 of 49 targeted pesticides, including the formulation synergist/co-formulant piperonyl butoxide — alongside EU SPRINT's 100% detection across 128 rural homes (25–121 residues/home; conventional 3x organic, DOI 10.1016/j.scitotenv.2023.167797).",
+      "aero_connection": "Proves non-farming residents accumulate complex pesticide + synergist dust mixtures indoors (M1 protocol), exposing the severity of n = 0 indoor dust assays on Ærø.",
+      "anti_exaggeration_guardrail": "External field context (X0/M1); foreign dust concentrations are never attributed as measured Ærø levels."
+    },
+    {
+      "id": "GE04",
+      "block_id": "B6_GROUND_EXPERIENCE",
+      "source_tier": "PEER_REVIEWED_STUDY",
+      "title": "Antibody response to SARS-CoV-2 mRNA vaccination in Danish adults exposed to PFAS (The ENFORCE study)",
+      "publisher_or_venue": "Environmental Research (Grandjean et al., 2024 · Gold OA · G_VERIFY PASS)",
+      "published_date": "2024",
+      "doi": "10.1016/j.envres.2024.120039",
+      "canonical_url": "https://doi.org/10.1016/j.envres.2024.120039",
+      "verification_status": "G_VERIFY_AND_DOI_VERIFIED",
+      "verified_key_finding": "In 371 Danish adults aged 50–69 (median PFOS 5.32 ng/mL), each doubling in serum ∑PFAS was associated with an 802 BAU/mL lower median booster antibody increment (95% CI: -1812 to 208, p = 0.12) — showing immunotoxic pressure extends to adult cohorts, not only infants.",
+      "aero_connection": "Directly grounds framing PFAS/chemical exposure for ALL Danish residents (adults, seniors, children), moving beyond narrow infant-only narratives.",
+      "anti_exaggeration_guardrail": "Observational adult cohort with wide confidence intervals (p = 0.12); reported transparently without overclaiming statistical significance."
+    },
+    {
+      "id": "GE05",
+      "block_id": "B6_GROUND_EXPERIENCE",
+      "source_tier": "PEER_REVIEWED_STUDY",
+      "title": "Deep semi-confined aquifers (>100 m) & multi-residue water masking (Aparicio 2020 & 2024)",
+      "publisher_or_venue": "Journal of Hydrology (2024) & SN Applied Sciences (2020) · G_VERIFY PASS",
+      "published_date": "2024",
+      "doi": "10.1016/j.jhydrol.2024.131989",
+      "canonical_url": "https://doi.org/10.1016/j.jhydrol.2024.131989",
+      "verification_status": "G_VERIFY_AND_DOI_VERIFIED",
+      "verified_key_finding": "Detected synthetic pesticides in 100% of deep (>100 m) semi-confined artesian wells despite thousands-of-years radiocarbon ages (bypass/preferential conduits); companion study (DOI 10.1007/s42452-020-2513-x) found 73% of human drinking-water samples exceeded the 0.5 µg/L sum limit when only 7.4% exceeded individual 0.1 µg/L caps.",
+      "aero_connection": "Hydrogeological analog (M3) warning against 'deep/confined = safe' assumptions and illustrating the exact single-limit masking seen in Rise Vandværk's 6-metabolite water on 2026-07-08.",
+      "anti_exaggeration_guardrail": "Calibrated analog (M3); Argentine geology differs from Ærø's fractured glacial till and concentrations are never ported (X0)."
+    },
+    {
+      "id": "AE01",
+      "block_id": "B7_AERO_2026_AND_AIR",
+      "source_tier": "OFFICIAL_AGENCY",
+      "title": "Eurofins Accredited Extended Reports (08.07.2026) — Marstal (AR-26-CA-26062720-01) & Rise (AR-26-CA-26062760-01)",
+      "publisher_or_venue": "Eurofins Miljø A/S · Published by Ærø Forsyning A/S & Rise Vandværk a.m.b.a.",
+      "published_date": "2026-07-08",
+      "doi": null,
+      "canonical_url": "https://aeroeforsyning.dk/ydelser/drikkevand/vandanalyse-aero-vand",
+      "canonical_url_da": "https://risevand.dk/vandkvalitet/",
+      "verification_status": "HTTP_200_LIVE_PDF_VERIFIED",
+      "verified_key_finding": "Marstal exit (after 6 sand filters + 2x AC + 2x UV): TFA 0.57, DMS 0.035, R471811 0.029 µg/L, PFOA/PFAS-4 0.072 ng/L, NVOC 4.6 ! mg/L (>4.0). Rise exit (sand-only, no AC): 6 simultaneous synthetic metabolites (TFA 0.66, DC 0.048, BAM 0.047, LM6 0.020, R471811 0.016, MDC 0.013 = 0.804 µg/L; LM2 LOD raised 5x by interference) + NVOC 4.6 ! mg/L.",
+      "aero_connection": "Direct primary accredited measurements on Ærø (Kommune 492), archived with SHA-256 hashes in acueduct specifications.",
+      "anti_exaggeration_guardrail": "Single-day post-flush snapshots at Afgang vandværk; Eurofins p. 7 marks limits indicative (vejledende) as statutory compliance point is consumer tap."
+    },
+    {
+      "id": "AE02",
+      "block_id": "B7_AERO_2026_AND_AIR",
+      "source_tier": "OFFICIAL_AGENCY",
+      "title": "Bilag 13 (25.11.2026) — Ærø Vand A/S Status over vandkvalitet 2026 + Ærø Kommune Tilsynsrapporter",
+      "publisher_or_venue": "HOHcon for Ærø Vand A/S & Ærø Kommune (Vandforsyningsplan 2017–2029)",
+      "published_date": "2026-11-25",
+      "doi": null,
+      "canonical_url": "https://www.aeroekommune.dk/mit-liv/natur-og-miljoe/vand-og-spildevand/drikkevand/tilsyn-med-almene-vandvaerker",
+      "verification_status": "HTTP_200_LIVE_PDF_VERIFIED",
+      "verified_key_finding": "Confirms only 1 of 4 production waterworks (Marstal) operates activated carbon; documents 2025 DMS exceedance (0.120 µg/L), R471811 non-retention, uncertain DMS carbon durability/saturation over longer operating times, and raw-water swap with Rise (2020/21). Ærø Vand website explicitly cites 'blanding imellem boringerne'.",
+      "aero_connection": "Primary municipal engineering record proving carbon filtration is a finite, saturable, temporary barrier available at only 1 of 4 plants.",
+      "anti_exaggeration_guardrail": "Credits Marstal's AC for reducing BAM/DC below 0.01 µg/L while fresh; does not ascribe malicious intent to borehole blending."
+    },
+    {
+      "id": "AE03",
+      "block_id": "B7_AERO_2026_AND_AIR",
+      "source_tier": "OFFICIAL_AGENCY",
+      "title": "External Rural Air & Dust Benchmarks: France PestiRiv / PhytAtmo (ANSES) & Netherlands OBO (RIVM)",
+      "publisher_or_venue": "ANSES / Santé publique France (2023/2025) & RIVM Rapport 2019-0052",
+      "published_date": "2025",
+      "doi": "10.3390/ijerph20053882",
+      "canonical_url": "https://www.anses.fr/fr/content/pestiriv-resultats-etude-exposition-riverains-pesticides",
+      "verification_status": "CROSSREF_200_AND_HTTP_200_VERIFIED",
+      "verified_key_finding": "France PhytAtmo detected autumn prosulfocarb ambient air peaks up to 274 ng/m³ (Plaine d'Aunis; ANSES noted ~1.05% standalone acute VTR while highlighting drift/volatility); PestiRiv (265 sites, ~2,700 people) & NL RIVM/OBO (DOI 10.21945/RIVM-2019-0052; 10.2196/27883) confirmed elevated air, house-dust, and biological impregnation near sprayed fields.",
+      "aero_connection": "Contextualizes Ærø's n = 0 air/dust vacuum despite 20,006.4 kg prosulfocarb (227.3 kg/km²) sprayed on an 88 km² island.",
+      "anti_exaggeration_guardrail": "Strict X0 isolation: external French/Dutch measurements demonstrate why monitoring matters and are NEVER attributed as measured Ærø concentrations."
+    }
+  ]
+}
